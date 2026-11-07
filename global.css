@@ -1,0 +1,48 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+.root {
+    --main-color: #37176f;
+    --secondary-bg-color: #030303;
+    --text-color: #dfdae7;
+
+
+    --main-font: 'Poppins', sans-serif;
+    --submain-font: 'Inter', sans-serif;
+
+
+    --background-gradient: linear-gradient(3deg,
+                    rgba(27, 14, 49, 1) 33%,
+                    rgba(56, 24, 112, 1) 56%,
+                    rgba(33, 16, 62, 1) 84%);
+
+    --homepage-bg: linear-gradient(4deg,
+                rgba(0, 0, 0, 1) 2%,
+                rgba(33, 16, 62, 1) 27%,
+                rgba(56, 24, 112, 1) 51%,
+                rgba(27, 14, 49, 1) 76%,
+                rgba(7, 7, 7, 1) 89%  );
+
+                background-color: #37176f;
+                border-radius: 24.15px;
+                overflow: hidden;
+                border: 0.75px solid;
+                border-color: #37176f;
+}
+
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+
+html {
+    scroll-behavior: smooth;
+
+}
+
+body {
+    min-height: 100dvh;
+}
