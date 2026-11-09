@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login | Evently</title>
+    <link rel="stylesheet" href="global.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="auth-page login-page">
+    <main class="auth-card">
+        <div class="logo-panel"><img class="logo-icon" src="img/logo-icon.png" onerror="this.onerror=null; this.src='img/logo-icon.svg';" alt="Evently logo"></div>
+        <section class="form-panel">
+            <a class="switch-link" href="register.html">Register&nbsp; →</a>
+            <h1 class="login-title">Evently</h1>
+            <form class="auth-form" id="login-form" autocomplete="off" novalidate>
+                <label class="field-label" for="login-email">Email:</label>
+                <input class="auth-input" id="login-email" name="email" type="email" autocomplete="off" placeholder="juan@gmail.com" required>
+                <label class="field-label" for="login-password">Password:</label>
+                <input class="auth-input" id="login-password" name="password" type="password" autocomplete="new-password" required>
+                <a class="forgot-link" href="#">Forgot Password?</a>
+                <p class="form-error" id="login-error" aria-live="polite"></p>
+                <button class="primary-button" type="submit">Login</button>
+                <p class="auth-footer">Don't have an account yet? <a href="register.html">Register</a></p>
+            </form>
+        </section>
+    </main>
+    <script src="script.js" defer></script>
+</body>
+</html>
