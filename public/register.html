@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register | Evently</title>
+    <link rel="stylesheet" href="global.css">
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <script defer src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+</head>
+<body class="auth-page register-page">
+    <main class="auth-card">
+        <div class="logo-panel"><img class="logo-full" src="img/logo-full.png" onerror="this.onerror=null; this.src='img/logo-full.svg';" alt="Evently"></div>
+        <section class="form-panel">
+            <a class="switch-link" href="dashboard.html">Return&nbsp; →</a>
+            <form class="auth-form" id="register-form" autocomplete="off" novalidate>
+                <input class="auth-input" name="email" type="email" autocomplete="off" placeholder="Email" required>
+                <input class="auth-input" name="firstName" type="text" placeholder="First Name" required>
+                <input class="auth-input" name="lastName" type="text" placeholder="Last Name" required>
+                <div class="password-row">
+                    <input name="password" type="password" autocomplete="new-password" placeholder="Password" required>
+                    <span class="lock-box" aria-hidden="true"><span class="lock-icon"></span></span>
+                    <input name="confirmPassword" type="password" autocomplete="new-password" placeholder="Confirm Password" required>
+                </div>
+                <div class="role-toggle" role="group" aria-label="Role">
+                    <button class="role-button selected" type="button" data-role="attendee">Attendee</button>
+                    <button class="role-button" type="button" data-role="organizer">Organizer</button>
+                </div>
+                <p class="form-error" id="register-error" aria-live="polite"></p>
+                <button class="primary-button" type="submit">Register</button>
+                <p class="auth-footer">Already have an account? <a href="login.html">Login</a></p>
+            </form>
+        </section>
+    </main>
+    <script src="script.js" defer></script>
+</body>
+</html>

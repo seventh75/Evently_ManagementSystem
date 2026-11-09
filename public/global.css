@@ -1,0 +1,25 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+:root {
+    --main-color: #3d197b;
+    --secondary-bg-color: #030207;
+    --text-color: #dfdae7;
+    --main-font: 'Poppins', sans-serif;
+    --submain-font: 'Inter', sans-serif;
+    --background-gradient: linear-gradient(180deg, #401b86 0%, #2b125d 100%);
+    --homepage-bg: linear-gradient(180deg, #1d0a3b 0%, #07060b 100%);
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    min-height: 100dvh;
+}

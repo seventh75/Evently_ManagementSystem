@@ -1,0 +1,769 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <script defer src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="../admin/admin.css">
+    <script src="../admin/section.js"></script>
+
+</head>
+<body>
+
+        <!-- ============== SIDEBAR ============== -->
+        <div class="sidebar d-none d-md-block">
+            <nav class="nav flex-column">
+
+                <div class="card" id="brand">
+                        <img src="../img/evee.jpg" alt="evently_logo">
+                </div>
+
+                <div class="sidebar-user">
+                    <i class="bi bi-person-check avatar"></i>
+                    <div class="user-info">
+
+                        <div class="label-name" id="currentName"></div>
+                        <span class="label-active">Admin</span>           
+
+                    </div>
+                </div>
+
+                <button class="nav-link nav-item-lms active" data-section="dashboard" onclick="showSection(this);">
+                    <span class="icon"><i class="bi bi-house"></i></span>
+                    <span class="description">Dashboard</span> <span class="right-align"> > </span>
+                </button>
+
+            
+                <p class="sidebar-section-category">User Management</p>
+                
+                <button class="nav-link nav-item-lms" data-section="members" onclick="showSection(this);">
+                    <span class="icon"><i class="bi bi-people"></i></span>
+                    <span class="description">Attendees</span> <span class="right-align"> > </span>
+                </button>
+                
+
+                <button class="nav-link nav-item-lms" data-section="faculty" onclick="showSection(this);">
+                    <span class="icon"><i class="bi bi-person-badge"></i></span>
+                    <span class="description">Organizers </span> <span class="right-align"> > </span>
+                </button>
+
+                <p class="sidebar-section-category">Event Management</p>
+
+                <button class="nav-link nav-item-lms" data-section="books" onclick="showSection(this);">
+                    <span class="icon"><i class="bi bi-book"></i></i></span>
+                    <span class="description">Events</span> <span class="right-align"> > </span>
+                </button>
+
+                <button class="nav-link nav-item-lms" data-section="borrowed" onclick="showSection(this);">
+                    <span class="icon"> <i class="bi bi-bag"></i></span>
+                    <span class="description">Reviews</span> <span class="right-align"> > </span>
+                </button>
+                
+                <p class="sidebar-section-category">Activities and Reports</p>
+                
+                <button class="nav-link nav-item-lms" data-section="deleted" onclick="showSection(this);">
+                    <span class="icon"><i class="bi bi-trash3"></i></span>
+                    <span class="description">Deleted Recently</span> <span class="right-align"> > </span>
+                </button>
+
+                <button class="nav-link nav-item-lms" data-section="activity" onclick="showSection(this);">
+                    <span class="icon"><i class="bi bi-file-text"></i></span>
+                    <span class="description">Activity Log</span> <span class="right-align"> > </span>
+                </button>
+                
+                <button class="nav-link nav-item-lms" data-section="reports" onclick="showSection(this);">
+                    <span class="icon"><i class="bi bi-flag"></i></i></span>
+                    <span class="description">Reports</span> <span class="right-align"> > </span>
+                </button>
+
+            </nav>
+
+            <div class="sidebar-footer">
+                <button class="btn btn-danger" data-bs-toggle="modal" data-bs-target="#exitModal">Exit System
+                    <i class="bi bi-box-arrow-left ms-1"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- MOBILE  SIDEBAR VIEW -->
+        <div class="offcanvas offcanvas-start" id="mobileSidebar" tabindex="-1" aria-labelledby="mobileSidebarLabel"
+            style="width: 260px; background-color: #1a5c2a ">
+
+
+            <div class="offcanvas-header" style="background-color: #1a5c2a; border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+                    padding: 14px 16px;">
+                <span id="mobileSidebarLabel"
+                    style="color: #fff; font-size: 1.1rem; font-weight: 700; letter-spacing: 2px;">LMS</span>
+                <button type="button" class="btn-close btn-close-white" data-bs-dismiss="offcanvas"
+                    aria-label="Close"></button>
+            </div>
+
+            <div class="offcanvas-body p-0 d-flex flex-column">
+                <div class="sidebar-user" style="background-color:#EBE1E1;">
+                    <div class="avatar"><i class="bi bi-person-bounding-box"></i></div>
+                    <div class="user-info">
+                        <div>
+                            <span class="status-dot"></span>
+                            <span class="label-active">active</span>
+                        </div>
+                        <span class="label-name" id="currentName"></span>
+                        <div class="btn-group" role="group"></div>
+                    </div>
+                </div>
+
+                <nav class="nav flex-column flex-grow-1">
+                    <button class="nav-link nav-item-lms active" data-section="dashboard"
+                        onclick="showSection(this); closeOffcanvas();">
+                        <span class="icon"><i class="bi bi-house"></i></span>
+                        <span class="description">Dashboard</span> <span class="right-align"> > </span>
+                    </button>
+
+                    <button class="nav-link nav-item-lms" data-section="members"
+                        onclick="showSection(this); closeOffcanvas();">
+                        <span class="icon"><i class="bi bi-people"></i></span>
+                        <span class="description">User Management</span> <span class="right-align"> > </span>
+                    </button>
+
+                    <button class="nav-link nav-item-lms" data-section="faculty"
+                        onclick="showSection(this); closeOffcanvas();">
+                        <span class="icon"><i class="bi bi-person-badge"></i></span>
+                        <span class="description">Faculty</span> <span class="right-align"> > </span>
+                    </button>
+
+                    <button class="nav-link nav-item-lms" data-section="books"
+                        onclick="showSection(this); closeOffcanvas();">
+                        <span class="icon"><i class="bi bi-book"></i></span>
+                        <span class="description">Book Accessions</span> <span class="right-align"> > </span>
+                    </button>
+
+                    <button class="nav-link nav-item-lms" data-section="borrowed"
+                        onclick="showSection(this); closeOffcanvas();">
+                        <span class="icon"><i class="bi bi-bag"></i></span>
+                        <span class="description">Borrowed List</span> <span class="right-align"> > </span>
+                    </button>
+
+                    <button class="nav-link nav-item-lms" data-section="toreturn"
+                        onclick="showSection(this); closeOffcanvas();">
+                        <span class="icon"><i class="bi bi-back"></i></span>
+                        <span class="description">To Return List</span> <span class="right-align"> > </span>
+                    </button>
+
+                    <button class="nav-link nav-item-lms" data-section="returned"
+                        onclick="showSection(this); closeOffcanvas();">
+                        <span class="icon"><i class="bi bi-arrow-return-left"></i></span>
+                        <span class="description"> Returned List</span> <span class="right-align"> > </span>
+                    </button>
+                </nav>
+
+
+                <div class="sidebar-footer pb-4">
+                    <button class="btn btn-danger" data-bs-toggle="modal" data-bs-target="#exitModal"
+                        data-bs-dismiss="offcanvas">Logout
+                        <i class="bi bi-box-arrow-left ms-1"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+
+        <!-- ============== MAIN CONTENT ============== -->
+        <div class="main-content">
+            <div class="top-header d-flex justify-content-baseline align-items-center">
+                <button class="btn-hamburger d-md-none" data-bs-toggle="offcanvas" data-bs-target="#mobileSidebar"
+                    aria-controls="mobileSidebar" aria-label="Toggle navigation">
+                    <i class="bi bi-list"></i>
+                </button>
+                
+                <div class="date-time">
+                    <div class="date">Monday, December 2, 2026</div>
+                    <div class="time">| 12:30 PM</div>
+                </div>
+            </div>
+            <div class="page-body">
+
+                <!-- ============== DASHBOARD SECTION ============== -->
+
+                <div id="section-dashboard" class="section active">
+                    <div class="row">
+                    <div class="col-md-4">
+                            <div class="btn stat-card" data-section="books" onclick="showSection(this);">
+                                <div>
+                                    <?php countBooks($conn); ?>
+                                    <div class="stat-label">Book Accessions</div>
+                                </div>
+                                <i class="bi bi-book stat-icon"></i>
+                            </div>
+                        </div>
+
+                        <div class="col-md-4">
+                            <div class="btn stat-card" data-section="members" onclick="showSection(this);">
+                                <div>
+                                    <?php countMembers($conn); ?>
+                                    <div class="stat-label">Registered Members</div>
+                                </div>
+                                <i class="bi bi-people stat-icon"></i>
+                            </div>
+                        </div>
+                        <div class="col-md-4">
+                            <div class="btn stat-card" data-section="faculty" onclick="showSection(this);">
+                                <div>
+                                    <?php countFaculty($conn); ?>
+                                    <div class="stat-label">Library Staff</div>
+                                </div>
+                                <i class="bi bi-person-badge stat-icon"></i>
+                            </div>
+                        </div>
+
+                    </div>
+
+                    <div class="row">
+                        <div class="col-md-6">
+                            <div class="btn stat-card" data-section="borrowed" onclick="showSection(this);">
+                                <div>
+                                    <?php countBorrowedBooks($conn); ?>
+                                    <div class="stat-label">Total Borrowed Books</div>
+                                </div>
+                                <i class="bi bi-bag stat-icon"></i>
+                            </div>
+                        </div>
+                        <!-- <div class="col-md-4">
+                            <div class="btn stat-card" data-section="toreturn" onclick="showSection(this);">
+                                <div>
+                                    <?php countBorrowedBooks($conn); ?>
+                                    <div class="stat-label">To Return Books</div>
+                                </div>
+                                <i class="bi bi-back stat-icon"></i>
+                            </div>
+                        </div> -->
+                        <div class="col-md-6">
+                            <div class="btn stat-card" data-section="returned" onclick="showSection(this);">
+                                <div>
+                                    <?php countReturnedBooks($conn); ?>
+                                    <div class="stat-label">Total Returned Books</div>
+                                </div>
+                                <i class="bi bi-arrow-left stat-icon"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- mini-table for activity logs (activity in last 7 days,  month, year) -->
+                <!-- event analytics -->
+            
+                <!-- ============== EVENTS SECTION ============== -->
+                <div id="section-books" class="section">
+                    <div class="panel">
+                        <div class="section-heading">
+                            <div class="icon-box">
+                                <i class="bi bi-book-half"></i>
+                                <span>Book Accessions Section</span>
+                            </div>
+                        </div>
+
+
+                        <div class="toolbar">
+                                <div class="input-group">
+                                    <span class="input-group-text"><i class="bi bi-search"></i></span>
+                                    <input type="text" name="member-search" id="member-search" class="form-control"
+                                    placeholder="Search name, email, ..." oninput="filterTable('booksTable', this.value)">
+                                    <a href="createBook.php">
+                                        <button class="btn btn-success btn-md me-5 rounded-0" onclick="toggleForm('memberForm')"><i
+                                        class="bi bi-plus rounded-0"></i> Add new Book</button>
+                                    </a>
+                                    <button class="btn btn-outline-secondary btn-md rounded-0" onclick="toggleForm('memberForm')"><i class="bi bi-filetype-xls"></i> Download</button>
+
+                                    <!-- <div class="form-check">
+                                        <input class="form-check-input" type="checkbox" value="" id="checkDefault">
+                                        <label class="form-check-label" for="checkDefault">
+                                            Select All
+                                        </label>
+                                    </div> -->
+
+                                    <!-- <div class="dropdown">
+                                        <button class="btn btn-secondary dropdown-toggle ms-1" type="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                            <i class="bi bi-filter"></i>Filter</button>
+                                        <ul class="dropdown-menu">
+                                            <li><a class="dropdown-item" href="#">Ascending</a></li>
+                                            <li><a class="dropdown-item" href="#">Descending</a></li>
+                                            <li><a class="dropdown-item" href="#">Something else here</a></li>
+                                        </ul>
+                                    </div> -->
+                                </div>
+                            </div>
+
+
+                        <div class="table-responsive">
+                            <table class="table lms-table table-striped " id="booksTable">
+                                <?php showBooks($conn, "Admin") ?>
+                            </table>
+                        </div>
+
+
+                        <!-- ================= UPDATE BOOK FORM ================= -->
+                        <div class="form-section" id="updateBookForm">
+                            <h6><i class="bi bi-bookmark-plus me-2"></i>Update Book</h6>
+                            <form action="../Controller/updateBook.php" method="post">
+                                <input type="hidden" name="bookID" id="bookID">
+                                <div class="row g-6">
+                                    <div class="col-md-6">
+                                        <label class="form-label">Title:</label>
+                                        <input type="text" class="form-control form-control-md" name="title" required
+                                            id="bookTitle">
+                                    </div>
+                                    <div class="col-md-6">
+                                        <label class="form-label">Author:</label>
+                                        <input type="text" class="form-control form-control-md" name="author" required
+                                            id="bookAuthor">
+                                    </div>
+                                    <div class="col-md-6">
+                                        <label class="form-label">Genre:</label>
+                                        <select class="form-select form-select-xs" name="genre" required id="bookGenre">
+                                            <option value="Fiction">Fiction</option>
+                                            <option value="Non-Fiction">Non-Fiction</option>
+                                            <option value="Drama">Drama</option>
+                                            <option value="Poetry">Poetry</option>
+                                        </select>
+                                    </div>
+                                </div>
+
+                                <div class="col-12 d-flex gap-3" style="margin-top: 1.2rem;">
+                                    <button class="btn btn-success btn-sm" type="submit"><i
+                                            class="bi bi-bookmark-plus me-2"></i>Update
+                                        book</button>
+                                    <button class="btn btn-secondary btn-sm" onclick="toggleForm('updateBookForm')"><i
+                                            class="bi bi-backspace me-2"></i>Cancel</button>
+                                </div>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- ============== ATTENDEES SECTION ============== -->
+                <div id="section-members" class="section">
+                    <div class="panel">
+                        <div class="section-heading">
+                            <div class="icon-box">
+                                <i class="bi bi-people-fill"></i>
+                                <span>Members Section</span>
+                            </div>
+                        </div>
+
+                        <div class="toolbar">
+                            <div class="input-group">
+                                <span class="input-group-text"><i class="bi bi-search"></i></span>
+                                <input type="text" name="member-search" id="member-search" class="form-control"
+                                placeholder="Search name, email, ..." oninput="filterTable('booksTable', this.value)">
+                                <a href="addMember.php">
+                                    <button class="btn btn-success btn-md me-5 rounded-0">
+                                        <i class="bi bi-plus-lg"></i> Add new Member
+                                    </button>
+                                </a>
+                                <button class="btn btn-outline-secondary btn-md rounded-0" onclick="toggleForm('memberForm')"><i class="bi bi-filetype-xls"></i> Download</button>
+
+                                <!-- <div class="form-check">
+                                    <input class="form-check-input" type="checkbox" value="" id="checkDefault">
+                                    <label class="form-check-label" for="checkDefault">
+                                        Select All
+                                    </label>
+                                </div> -->
+
+                                <!-- <div class="dropdown">
+                                    <button class="btn btn-secondary dropdown-toggle ms-1" type="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                        <i class="bi bi-filter"></i>Filter</button>
+                                    <ul class="dropdown-menu">
+                                        <li><a class="dropdown-item" href="#">Ascending</a></li>
+                                        <li><a class="dropdown-item" href="#">Descending</a></li>
+                                        <li><a class="dropdown-item" href="#">Something else here</a></li>
+                                    </ul>
+                                </div> -->
+                            </div>
+                        </div>
+                    
+
+
+
+
+                        <div class="table-responsive">
+                            <table class="table lms-table table-striped" id="membersTable">
+
+                            <?php showMembers($conn, "Admin") ?>
+
+
+                            </table>    
+                        </div>
+
+
+                        <!-- //To be discarded -->
+
+                        <div class="form-section" id="memberForm">
+                            <h6><i class="bi bi-person-plus me-2"></i>Add New Member</h6>
+
+                            <form action="../Controller/insertMember.php" method="post">
+                                <div class="row g-3">
+
+
+                                    <div class="col-md-4">
+                                        <label class="form-label">First Name:</label>
+                                        <input type="text" class="form-control form-control-md" name="firstName" required
+                                            placeholder=>
+                                    </div>
+                                    <div class="col-md-4">
+                                        <label class="form-label">Last Name:</label>
+                                        <input type="text" class="form-control form-control-md" name="lastName" required
+                                            placeholder=>
+                                    </div>
+                                    <div class="col-md-4">
+                                        <label class="form-label">Contact:</label>
+                                        <div class="input-group">
+                                            <input type="number" class="form-control form-control-sm" required
+                                                name="contact">
+                                        </div>
+                                    </div>
+                                    <br>
+                                    <div class="col-12 d-flex gap-3">
+                                        <button class="btn btn-success btn-sm" type="submit"><i
+                                                class="bi bi-person-plus me-1"></i>Add
+                                            member</button>
+                                        <button class="btn btn-secondary btn-sm" onclick="toggleForm('memberForm')"><i
+                                                class="bi bi-backspace me-1"></i>Cancel</button>
+                                    </div>
+                            </form>
+                        </div>
+
+                        <div class="form-section" id="updateMember">
+                            <h6><i class="bi bi-person-plus me-2"></i>Update Member</h6>
+
+                            <div class="row g-3">
+                                <form action="../Controller/updateMember.php" method="post">
+                                    <input type="hidden" name="membershipID" id="membershipID">
+                                    <div class="col-md-4">
+                                        <label class="form-label">First Name:</label>
+                                        <input type="text" class="form-control form-control-md" id='firstName'
+                                            name="firstName" required placeholder=>
+                                    </div>
+                                    <div class="col-md-4">
+                                        <label class="form-label">Last Name:</label>
+                                        <input type="text" class="form-control form-control-md" id='lastName'
+                                            name="lastName" required placeholder=>
+                                    </div>
+                                    <div class="col-md-4">
+                                        <label class="form-label">Contact:</label>
+                                        <div class="input-group">
+                                            <div class="input-group-text">09</div>
+                                            <input type="number" class="form-control form-control-sm" id='contact' required
+                                                name="contact">
+                                        </div>
+                                    </div>
+                                    <br>
+                                    <div class="col-12 d-flex gap-3">
+                                        <button class="btn btn-success btn-sm" type="submit"><i
+                                                class="bi bi-person-plus me-1"></i>Update Member</button>
+                                        <button class="btn btn-secondary btn-sm" onclick="toggleForm('updateMember')"><i
+                                                class="bi bi-backspace me-1"></i>Cancel</button>
+                                    </div>
+                                </form>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- ============== ORGANIZERS STAFF SECTION ============== -->
+                <div id="section-faculty" class="section">
+                    <div class="panel">
+                        <div class="section-heading">
+                            <div class="icon-box">
+                                <i class="bi bi-people-fill"></i>
+                                <span>Library Staff Section</span>
+                            </div>
+                        </div>
+                        <div class="toolbar">
+                                <div class="input-group">
+                                    <span class="input-group-text"><i class="bi bi-search"></i></span>
+                                    <input type="text" name="member-search" id="member-search" class="form-control"
+                                    placeholder="Search name, email, ..." oninput="filterTable('booksTable', this.value)">
+                                    <a href="addAdmin.php">
+                                        <button class="btn btn-success btn-md me-5 rounded-0" onclick="toggleForm('memberForm')">
+                                            <i class="bi bi-plus-lg  rounded-0"></i> Add new Admin
+                                        </button>
+                                    </a>
+                                    <button class="btn btn-outline-secondary btn-md rounded-0" onclick="toggleForm('memberForm')"><i class="bi bi-filetype-xls rounded-0"></i> Download</button>
+
+                                    <!-- <div class="form-check">
+                                        <input class="form-check-input" type="checkbox" value="" id="checkDefault">
+                                        <label class="form-check-label" for="checkDefault">
+                                            Select All
+                                        </label>
+                                    </div> -->
+
+                                    <!-- <div class="dropdown">
+                                        <button class="btn btn-secondary dropdown-toggle ms-1" type="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                            <i class="bi bi-filter"></i>Filter</button>
+                                        <ul class="dropdown-menu">
+                                            <li><a class="dropdown-item" href="#">Ascending</a></li>
+                                            <li><a class="dropdown-item" href="#">Descending</a></li>
+                                            <li><a class="dropdown-item" href="#">Something else here</a></li>
+                                        </ul>
+                                    </div> -->
+                                </div>
+                            </div>
+
+                        <div class="table-responsive">
+                            <table class="table lms-table table-striped" id="membersTable">
+
+                                <?php showFaculty($conn) ?>
+
+
+                            </table>
+                        </div>
+
+                        <div class="form-section" id="memberForm">
+                            <h6><i class="bi bi-person-plus me-2"></i>Add New Member</h6>
+
+                            <form action="../Controller/insertMember.php" method="post">
+                                <div class="row g-3">
+
+
+                                    <div class="col-md-4">
+                                        <label class="form-label">First Name:</label>
+                                        <input type="text" class="form-control form-control-md" name="firstName" required
+                                            placeholder=>
+                                    </div>
+                                    <div class="col-md-4">
+                                        <label class="form-label">Last Name:</label>
+                                        <input type="text" class="form-control form-control-md" name="lastName" required
+                                            placeholder=>
+                                    </div>
+                                    <div class="col-md-4">
+                                        <label class="form-label">Contact:</label>
+                                        <div class="input-group">
+                                            <input type="number" class="form-control form-control-sm" required name="contact">
+                                        </div>
+                                    </div>
+                                    <br>
+                                    <div class="col-12 d-flex gap-3">
+                                        <button class="btn btn-success btn-sm" type="submit"><i
+                                                class="bi bi-person-plus me-1"></i>Add
+                                            member</button>
+                                        <button class="btn btn-secondary btn-sm" onclick="toggleForm('memberForm')"><i
+                                                class="bi bi-backspace me-1"></i>Cancel</button>
+                                    </div>
+                            </form>
+                        </div>
+
+                        <div class="form-section" id="updateMember">
+                            <h6><i class="bi bi-person-plus me-2"></i>Update Member</h6>
+
+                            <div class="row g-3">
+                                <form action="../Controller/updateMember.php" method="post">
+                                    <input type="hidden" name="membershipID" id="membershipID">
+                                    <div class="col-md-4">
+                                        <label class="form-label">First Name:</label>
+                                        <input type="text" class="form-control form-control-md" id='firstName' name="firstName"
+                                            required placeholder=>
+                                    </div>
+                                    <div class="col-md-4">
+                                        <label class="form-label">Last Name:</label>
+                                        <input type="text" class="form-control form-control-md" id='lastName' name="lastName"
+                                            required placeholder=>
+                                    </div>
+                                    <div class="col-md-4">
+                                        <label class="form-label">Contact:</label>
+                                        <div class="input-group">
+                                            <div class="input-group-text">09</div>
+                                            <input type="number" class="form-control form-control-sm" id='contact' required
+                                                name="contact">
+                                        </div>
+                                    </div>
+                                    <br>
+                                    <div class="col-12 d-flex gap-3">
+                                        <button class="btn btn-success btn-sm" type="submit"><i
+                                                class="bi bi-person-plus me-1"></i>Update Member</button>
+                                        <button class="btn btn-secondary btn-sm" onclick="toggleForm('updateMember')"><i
+                                                class="bi bi-backspace me-1"></i>Cancel</button>
+                                    </div>
+                                </form>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- ============== REVIEW SECTION ============== -->
+                <div id="section-faculty" class="section">
+                    <div class="panel">
+                        <div class="section-heading">
+                            <div class="icon-box">
+                                <i class="bi bi-people-fill"></i>
+                                <span>Library Staff Section</span>
+                            </div>
+                        </div>
+                        <div class="toolbar">
+                                <div class="input-group">
+                                    <span class="input-group-text"><i class="bi bi-search"></i></span>
+                                    <input type="text" name="member-search" id="member-search" class="form-control"
+                                    placeholder="Search name, email, ..." oninput="filterTable('booksTable', this.value)">
+                                    <a href="addAdmin.php">
+                                        <button class="btn btn-success btn-md me-5 rounded-0" onclick="toggleForm('memberForm')">
+                                            <i class="bi bi-plus-lg  rounded-0"></i> Add new Admin
+                                        </button>
+                                    </a>
+                                    <button class="btn btn-outline-secondary btn-md rounded-0" onclick="toggleForm('memberForm')"><i class="bi bi-filetype-xls rounded-0"></i> Download</button>
+
+                                    <!-- <div class="form-check">
+                                        <input class="form-check-input" type="checkbox" value="" id="checkDefault">
+                                        <label class="form-check-label" for="checkDefault">
+                                            Select All
+                                        </label>
+                                    </div> -->
+
+                                    <!-- <div class="dropdown">
+                                        <button class="btn btn-secondary dropdown-toggle ms-1" type="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                            <i class="bi bi-filter"></i>Filter</button>
+                                        <ul class="dropdown-menu">
+                                            <li><a class="dropdown-item" href="#">Ascending</a></li>
+                                            <li><a class="dropdown-item" href="#">Descending</a></li>
+                                            <li><a class="dropdown-item" href="#">Something else here</a></li>
+                                        </ul>
+                                    </div> -->
+                                </div>
+                            </div>
+
+                        <div class="table-responsive">
+                            <table class="table lms-table table-striped" id="membersTable">
+
+                                <?php showFaculty($conn) ?>
+
+
+                            </table>
+                        </div>
+
+                        <div class="form-section" id="memberForm">
+                            <h6><i class="bi bi-person-plus me-2"></i>Add New Member</h6>
+
+                            <form action="../Controller/insertMember.php" method="post">
+                                <div class="row g-3">
+
+
+                                    <div class="col-md-4">
+                                        <label class="form-label">First Name:</label>
+                                        <input type="text" class="form-control form-control-md" name="firstName" required
+                                            placeholder=>
+                                    </div>
+                                    <div class="col-md-4">
+                                        <label class="form-label">Last Name:</label>
+                                        <input type="text" class="form-control form-control-md" name="lastName" required
+                                            placeholder=>
+                                    </div>
+                                    <div class="col-md-4">
+                                        <label class="form-label">Contact:</label>
+                                        <div class="input-group">
+                                            <input type="number" class="form-control form-control-sm" required name="contact">
+                                        </div>
+                                    </div>
+                                    <br>
+                                    <div class="col-12 d-flex gap-3">
+                                        <button class="btn btn-success btn-sm" type="submit"><i
+                                                class="bi bi-person-plus me-1"></i>Add
+                                            member</button>
+                                        <button class="btn btn-secondary btn-sm" onclick="toggleForm('memberForm')"><i
+                                                class="bi bi-backspace me-1"></i>Cancel</button>
+                                    </div>
+                            </form>
+                        </div>
+
+                        <div class="form-section" id="updateMember">
+                            <h6><i class="bi bi-person-plus me-2"></i>Update Member</h6>
+
+                            <div class="row g-3">
+                                <form action="../Controller/updateMember.php" method="post">
+                                    <input type="hidden" name="membershipID" id="membershipID">
+                                    <div class="col-md-4">
+                                        <label class="form-label">First Name:</label>
+                                        <input type="text" class="form-control form-control-md" id='firstName' name="firstName"
+                                            required placeholder=>
+                                    </div>
+                                    <div class="col-md-4">
+                                        <label class="form-label">Last Name:</label>
+                                        <input type="text" class="form-control form-control-md" id='lastName' name="lastName"
+                                            required placeholder=>
+                                    </div>
+                                    <div class="col-md-4">
+                                        <label class="form-label">Contact:</label>
+                                        <div class="input-group">
+                                            <div class="input-group-text">09</div>
+                                            <input type="number" class="form-control form-control-sm" id='contact' required
+                                                name="contact">
+                                        </div>
+                                    </div>
+                                    <br>
+                                    <div class="col-12 d-flex gap-3">
+                                        <button class="btn btn-success btn-sm" type="submit"><i
+                                                class="bi bi-person-plus me-1"></i>Update Member</button>
+                                        <button class="btn btn-secondary btn-sm" onclick="toggleForm('updateMember')"><i
+                                                class="bi bi-backspace me-1"></i>Cancel</button>
+                                    </div>
+                                </form>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- ============== ACTIVITY LOG SECTION ============== -->
+                <div id="section-activity" class="section">
+                    <div class="panel">
+                        <div class="section-heading">
+                            <div class="icon-box">
+                                <i class="bi bi-file-text"></i>
+                                <span>Activity Log Section</span>
+                            </div>
+                        </div>
+
+                        <div class="toolbar">
+                                <div class="input-group ">
+                                    <span class="input-group-text"><i class="bi bi-search"></i></span>
+                                    <input type="text" name="member-search" id="member-search" class="form-control"
+                                    placeholder="Search name, email, ..." oninput="filterTable('booksTable', this.value)">
+                                    <button class="btn btn-outline-secondary btn-md ms-5 rounded-0" onclick="toggleForm('memberForm')"><i class="bi bi-filetype-xls"></i> Download</button>
+
+                                    <!-- <div class="form-check">
+                                        <input class="form-check-input" type="checkbox" value="" id="checkDefault">
+                                        <label class="form-check-label" for="checkDefault">
+                                            Select All
+                                        </label>
+                                    </div> -->
+
+                                    <!-- <div class="dropdown">
+                                        <button class="btn btn-secondary dropdown-toggle ms-1" type="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                            <i class="bi bi-filter"></i>Filter</button>
+                                        <ul class="dropdown-menu">
+                                            <li><a class="dropdown-item" href="#">Ascending</a></li>
+                                            <li><a class="dropdown-item" href="#">Descending</a></li>
+                                            <li><a class="dropdown-item" href="#">Something else here</a></li>
+                                        </ul>
+                                    </div> -->
+                                </div>
+                            </div>
+                        
+
+                        <div class="table-responsive">
+                            <table class="table lms-table table-striped" id="returnedTable">
+                                <?php showReturned($conn, "Admin") ?>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+
+
+            </div>
+        </div>
+    
+
+        <script src="script.js"></script>
+
+
+</body>
+
+</html>
