@@ -143,7 +143,7 @@ body{
 }
 
 .sidebar .nav-link:hover {
-    background-color: var(--main-color--);
+    background-color: var(--alt-text-color--);
 }
 
 .sidebar .description {
@@ -216,7 +216,7 @@ body{
 
 .top-header {
     background-color: var(--main-color--);
-    color: var(--text-color);
+    color: var(--text-color--);
     padding: 0.6rem 2.5rem;
     font-size: 24px;
     font-weight: 800;
@@ -335,7 +335,7 @@ body{
     font-weight: 700;
     margin-left: 1.2rem;
     font-size: 2rem;
-    color: var(--alt-text-color);
+    color: var(--alt-text-color--);
 }
 
 .toolbar {
@@ -349,7 +349,7 @@ body{
 .toolbar .input-group-text {
     padding: 0.5rem 0.8rem;
     background-color: var(--main-color--);
-    color: var(--text-color);
+    color: var(--text-color--);
     font-weight: 600;
 }
 
@@ -425,7 +425,7 @@ body{
 }
 
 .badge-returned {
-    background-color: var(--text-color);
+    background-color: var(--text-color--);
     color: var(--green-dark);
     border-radius: 20px;
 
