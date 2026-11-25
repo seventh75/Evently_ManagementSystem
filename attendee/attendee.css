@@ -19,7 +19,7 @@
 
 body {
     min-height: 100dvh;
-    background-color: #000;
+    background-color: #000000;
 
 }
 
@@ -37,11 +37,10 @@ body {
 }
 
 .header a img {
-    height: auto;
-    width: 4vw;
-    object-fit: contain;
-    object-fit: cover;
-    object-position: center;
+    height: 3.5vh;
+    max-width: 6vw;
+    
+    margin: 1rem 2rem;
 }
 
 .header .navbar {
@@ -97,7 +96,7 @@ section {
 
 }
 
-.home-content i {
+.home .home-content i {
     position: absolute;
     right: 10rem;
     font-size: 3rem;
@@ -105,13 +104,13 @@ section {
 
 }
 
-.home-content img {
+.home .home-content img {
     border-radius: 12px;
     filter: blur(4px);
     border: 3px solid transparent;
 }
 
-.home-content .details {
+.home .home-content .details {
     font-family: var(--main-font);
     display: inline-block;
     position: absolute;
@@ -122,18 +121,18 @@ section {
 
 }
 
-.home-content .details h3{
+.home .home-content .details h3{
     font-size: 24px;
     font-weight: 700;
 
 }
 
-.home-content .details p i {
+.home .home-content .details p i {
     font-weight: 500;
     margin-right: 6px;
 }
 
-.home-content .see-event {
+.home .home-content .see-event {
     margin-top: 12px;
     
     
@@ -143,37 +142,84 @@ section {
     color: var(--text-color);
     font-weight: 500;
     background-color: var(--main-color);
-        color: var(--text-color);
-        margin-top: 12px;
-        padding: 6px 24px;
+    color: var(--text-color);
+    margin-top: 12px;
+    padding: 6px 24px;
 }
 
-.home-content .see-event a i {
-    font-weight: 600;
-}
 
 .home-content .see-event a:hover {
     background-color: var(--text-color);
-    color: var(--main-color);
-    transition: all 0.3s ease-in-out;
+    color: var(--secondary-bg-color);
+    transition: all 0.3s ease;
 }
 
 .home-content .more-events {
     display: flex;
     position: absolute;
-    left: 12rem;
-    bottom: 2rem;
+    left: 16rem;
+    bottom: 3rem;
 }
 
-.home-content .more-events .events{
+.home-content .more-events{
     display: flex;
     justify-content: space-around;
+    gap: 16px;
 
 }
 
-.home-content .more-events .events a {
-    background-color: var(--main-color);
-    padding: 6px 8px;
+.home-content .more-events a {
+    padding: 8px 16px;
+    color: var(--main-color);
+    border: 2px solid var(--main-color);
+    border-radius: 4px;
+    transition: 0.3s ease;
+    font-weight: 600;
+}
+
+
+.home-content .more-events a:hover {
+    color: var(--secondary-bg-color);
+    background-color: var(--text-color);
+
+}
+
+/* See Event */
+
+/* .see-event .event-img {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+
+.see-event .event-img img {
+    width: 100%;
+}
+
+.see-event .event-img .event-header {
+    position: absolute;
+    bottom: 4rem;
+    left: 8rem;
+    padding: 1rem 2rem;
+    border-left: 3px solid var(--main-color);
+} */
+
+.event {
+    display: flex;
+    width: 100%;
+    justify-content: center;
+}
+
+.event .events .event-card {
+    display: flex;
+    background-color: var(--text-color);
+    
+    
+}
+
+.event-card img {
+    width: auto;
+    height: 16vh;
 }
 
 

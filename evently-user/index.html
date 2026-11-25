@@ -1,0 +1,1752 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"/>
+    <title>Evently</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap"/>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.1/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-B/GM4XqrwHnWXNOWMbloTmrYXZg10cakYGmpfsR/bbzQ6JAJI4ihuyADKLnBgrCe" crossorigin="anonymous">
+    <script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.1/dist/js/bootstrap.bundle.min.js" integrity="sha384-1a/pXj49ZQ1aHEmrJ+gMw1otqoVsYwlEnlD8mIfY2TV03r20Y0CN7uqx1tQogjPL" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <input class="sr" type="radio" name="f" id="f-All" checked />
+    <input class="sr" type="radio" name="f" id="f-Sports"/>
+    <input class="sr" type="radio" name="f" id="f-Conferences" />
+    <input class="sr" type="radio" name="f" id="f-Concerts"/>
+    <input class="sr" type="radio" name="f" id="f-Expo" />
+
+    <header>
+      <div class="nav">
+        <a class="logo" href="#home"><span>EVENTLY.</span></a>
+        <nav>
+          <a href="#home">Home</a><a href="#events">Events</a>
+          <a href="#about">About us</a><a href="#attendance">Attendance</a>
+        </nav>
+        <a class="me avt-1" href="#attendance" aria-label="My tickets"></a>
+      </div>
+    </header>
+
+    <main>
+      <!-- HOME -->
+      <div class="page" id="home">
+        <section>
+          <div class="hero">
+            <input class="sr" type="radio" name="hero" id="h0" checked />
+            <input class="sr" type="radio" name="hero" id="h1"/>
+            <input class="sr" type="radio" name="hero" id="h2" />
+            <input class="sr" type="radio" name="hero" id="h3"/>
+            <input class="sr" type="radio" name="hero" id="h4" />
+
+            <div class="slide s0 ev1">
+              <div>
+                <h1>A Theatre Tour</h1>
+                <p> <i class="bi bi-geo-alt-fill pe-1"></i>SM MOA Arena, Pasay<br /> <i class="bi bi-calendar-fill pe-2"></i>December 12, 2026 | 5:00 PM</p>
+                <button class="btn" popovertarget="m1">SEE EVENT <i class="bi bi-arrow-right"></i></button>
+              </div>
+              
+              <label class="arrow" for="h1" aria-label="Next event"><i class="bi bi-arrow-right-circle-fill arrow"></i></label>
+              <div class="dots">
+                <label for="h0" class="on" aria-label="Slide 1"></label>
+                <label for="h1" class="" aria-label="Slide 2"></label>
+                <label for="h2" class="" aria-label="Slide 3"></label>
+                <label for="h3" class="" aria-label="Slide 4"></label>
+                <label for="h4" class="" aria-label="Slide 5"></label>
+              </div>
+            </div>
+            <div class="slide s1 ev2">
+              <div>
+                <h1>Fun Run Philippines</h1>
+                <p><i class="bi bi-geo-alt-fill pe-1"></i>SM MOA Arena, Pasay<br /><i class="bi bi-calendar-fill pe-2"></i>January 18, 2027 | 5:00 AM</p>
+                <button class="btn" popovertarget="m2">SEE EVENT <i class="bi bi-arrow-right"></i></button>
+              </div>
+              <label class="arrow" for="h2" aria-label="Next event"><i class="bi bi-arrow-right-circle-fill arrow"></i></label>
+              <div class="dots">
+                <label for="h0" class="" aria-label="Slide 1"></label>
+                <label for="h1" class="on" aria-label="Slide 2"></label>
+                <label for="h2" class="" aria-label="Slide 3"></label>
+                <label for="h3" class="" aria-label="Slide 4"></label>
+                <label for="h4" class="" aria-label="Slide 5"></label>
+              </div>
+            </div>
+            <div class="slide s2 ev3">
+              <div>
+                <h1>Manila Opens Tennis</h1>
+                <p><i class="bi bi-geo-alt-fill pe-1"></i>Rizal Memorial, Manila<br /><i class="bi bi-calendar-fill pe-2"></i>January 24, 2027 | 8:00 AM</p>
+                <button class="btn" popovertarget="m3">SEE EVENT <i class="bi bi-arrow-right"></i></button>
+              </div>
+              <label class="arrow" for="h3" aria-label="Next event"><i class="bi bi-arrow-right-circle-fill arrow"></i></label>
+              <div class="dots">
+                <label for="h0" class="" aria-label="Slide 1"></label>
+                <label for="h1" class="" aria-label="Slide 2"></label>
+                <label for="h2" class="on" aria-label="Slide 3"></label>
+                <label for="h3" class="" aria-label="Slide 4"></label>
+                <label for="h4" class="" aria-label="Slide 5"></label>
+              </div>
+            </div>
+            <div class="slide s3 ev4">
+              <div>
+                <h1>Local Expo</h1>
+                <p><i class="bi bi-geo-alt-fill pe-1"></i>National Museum, Manila<br /><i class="bi bi-calendar-fill pe-2"></i>January 31, 2027 | 10:00 AM</p>
+                <button class="btn" popovertarget="m4">SEE EVENT <i class="bi bi-arrow-right"></i></button>
+              </div>
+              <label class="arrow" for="h4" aria-label="Next event"><i class="bi bi-arrow-right-circle-fill arrow"></i></label>
+              <div class="dots">
+                <label for="h0" class="" aria-label="Slide 1"></label>
+                <label for="h1" class="" aria-label="Slide 2"></label>
+                <label for="h2" class="" aria-label="Slide 3"></label>
+                <label for="h3" class="on" aria-label="Slide 4"></label>
+                <label for="h4" class="" aria-label="Slide 5"></label>
+              </div>
+            </div>
+            <div class="slide s4 ev5">
+              <div>
+                <h1>Computer Education</h1>
+                <p><i class="bi bi-geo-alt-fill pe-1"></i>SMX Convention Center, Pasay<br /><i class="bi bi-calendar-fill pe-2"></i>February 5, 2027 | 9:00 AM</p>
+                <button class="btn" popovertarget="m5">SEE EVENT <i class="bi bi-arrow-right"></i></button>
+              </div>
+              <label class="arrow" for="h0" aria-label="Next event"><i class="bi bi-arrow-right-circle-fill arrow"></i></label>
+              <div class="dots">
+                <label for="h0" class="" aria-label="Slide 1"></label>
+                <label for="h1" class="" aria-label="Slide 2"></label>
+                <label for="h2" class="" aria-label="Slide 3"></label>
+                <label for="h3" class="" aria-label="Slide 4"></label>
+                <label for="h4" class="on" aria-label="Slide 5"></label>
+              </div>
+            </div>  
+          </div>
+
+          <div class="chips">
+            <a class="chip" href="#events" data-cat="Sports">Sports <i class="bi bi-arrow-right"></i></a>
+            <a class="chip" href="#events" data-cat="Conferences">Conferences <i class="bi bi-arrow-right"></i></a>
+            <a class="chip" href="#events" data-cat="Concerts">Concerts <i class="bi bi-arrow-right"></i></a>
+            <a class="chip" href="#events" data-cat="Expo">Expo <i class="bi bi-arrow-right"></i></a>
+          </div>
+          
+          <div class="feat">
+            <div class="img ev1"></div>
+            <div class="in">
+              <h3>A Theatre Tour</h3>
+              <div class="art"><i class="bi bi-person pe-2"></i>Rex Orange County</div>
+              <div class="art"><i class="bi bi-calendar pe-2"></i>December 12, 2026 | 5:00 PM</div>
+              <div class="art"><i class="bi bi-geo-alt pe-2"></i>SM MOA Arena, Pasay</div>
+              <div class="qty"><span><i class="bi bi-ticket pe-2"></i>Ticket quantity</span>
+
+                <div class="stepper">
+                  <button data-qty="-1">-</button>
+                  <span>1</span>
+                  <button data-qty="1">+</button>
+                </div>
+                <!-- <div class="qgrp">
+                  <div class="pills">
+                    <input class="sr" type="radio" name="fq" id="fq-1" value="1" checked/>
+                    <label for="fq-1">1</label>
+                    <input class="sr" type="radio" name="fq" id="fq-2" value="2"/>
+                    <label for="fq-2">2</label>
+                    <input class="sr" type="radio" name="fq" id="fq-3" value="3"/>
+                    <label for="fq-3">3</label>
+                    <input class="sr" type="radio" name="fq" id="fq-4" value="4"/>
+                    <label for="fq-4">4</label>
+                    <input class="sr" type="radio" name="fq" id="fq-5" value="5"/>
+                    <label for="fq-5">5</label>
+                  </div>
+                  <span class="tot">
+                    <b class="t1">₱2,500</b><b class="t2">₱5,000</b>
+                    <b class="t3">₱7,500</b><b class="t4">₱10,000</b>
+                    <b class="t5">₱12,500</b>
+                  </span>
+                  
+                </div> -->
+              </div>
+              <div class="pay">
+                <span class="muted">₱2,500 each</span>
+                <span class="total">₱2,500 each</span>
+              </div>
+
+              <!-- <div class="row">₱2,500 each</div> -->
+              <button class="btn g" popovertarget="m1" style="padding: 12px"><i class="bi bi-cart pe-3"></i>Buy tickets now
+              </button>
+            </div>
+          </div>
+        </section>
+
+        <!-- Events Section -->
+        <section>
+          <div class="grid">
+            <button class="card" popovertarget="m2" data-id="2" data-c="Sports" data-n="Fun Run Philippines" data-d="January 18, 2027" data-t="5:00 AM – 10:00 AM" data-v="SM MOA Arena, Pasay" data-p="600">
+                <div class="img ev2">
+                  <div class="date">JAN<b>18</b></div>
+                </div>
+                <div class="b">
+                  <span class="badge theme-warning">Sports</span>
+                  <h4>Fun Run Philippines</h4>
+                  <div class="mi"><i class="bi bi-geo-alt"></i>SM MOA Arena, Pasay</div>
+                  <div class="mi"><i class="bi bi-clock"></i>5:00 AM – 10:00 AM</div>
+                  <div class="mi" style="font-weight: 600; color: #d4d0d0; background: var(--pur2); padding: 4px 11px; border-radius: 8px; margin-left: 8.3rem; text-align: center;"> From ₱600
+                  </div>
+                </div>
+              </button>
+
+              <button class="card" popovertarget="m3" data-id="3" data-c="Sports" data-n="Manila Opens Tennis" data-d="January 24, 2027" data-t="8:00 AM – 6:00 PM" data-v="Rizal Memorial, Manila" data-p="900">
+                <div class="img ev3">
+                  <div class="date">JAN<b>24</b></div>
+                </div>
+                <div class="b">
+                  <span class="badge theme-warning">Sports</span>
+                  <h4>Manila Opens Tennis</h4>
+                  <div class="mi"><i class="bi bi-geo-alt"></i> Rizal Memorial, Manila </div>
+                  <div class="mi"><i class="bi bi-clock"></i> 8:00 AM – 6:00 PM </div>
+                  <div class="mi" style="font-weight: 600; color: #d4d0d0; background: var(--pur2); padding: 4px 12px; border-radius: 8px; margin-left: 8.3rem; text-align: center;"> From ₱900
+                  </div>
+              </button>
+
+              <button class="card" popovertarget="m4" data-id="4" data-c="Expo" data-n="Local Expo" data-d="January 31, 2027" data-t="10:00 AM – 7:00 PM" data-v="National Museum, Manila" data-p="150">
+                <div class="img ev4">
+                  <div class="date">JAN<b>31</b></div>
+                </div>
+                <div class="b">
+                  <span class="badge theme-primary">Expo</span>
+                  <h4>Local Expo</h4>
+                  <div class="mi"><i class="bi bi-geo-alt"></i> National Museum, Manila </div>
+                  <div class="mi"><i class="bi bi-clock"></i> 10:00 AM – 7:00 PM </div>
+                  <div class="mi" style="font-weight: 600; color: #d4d0d0; background: var(--pur2); padding: 4px 12px; border-radius: 8px; margin-left: 8.3rem; text-align: center;"> From ₱150
+                  </div>
+            </button>
+
+              <button class="card more">
+                <a class="more" href="#events">More Events
+                <i class="bi bi-arrow-right-circle ps-2"></i>
+              </a>
+                
+                
+            </button>
+
+          </div>
+        </section>
+
+        <section class="upcoming-events">
+          <div class="head">
+            <div>
+              <h2>Upcoming Events</h2>
+              <p class="sub" style="margin: 0">Explore Now ↑</p>
+            </div>
+            <a class="btn all-events" href="#events"><i class="bi bi-check-all pe-2"></i>All events</a>
+          </div>
+
+          <div class="grid">
+            <button class="card" popovertarget="m1" data-id="1" data-c="Concerts" data-n="A Theatre Tour" data-d="December 12, 2026" data-t="5:00 PM – 10:00 PM" data-v="SM MOA Arena, Pasay" data-p="2500">
+              <div class="img ev1">
+                <div class="date">DEC<b>12</b></div>
+              </div>
+              <div class="b">
+                <span class="badge theme-inverse">Concerts</span>
+                <h4>A Theatre Tour</h4>
+                <div class="mi"><i class="bi bi-geo-alt"></i>SM MOA Arena, Pasay </div>
+                <div class="mi"><i class="bi bi-clock"></i> 5:00 PM – 10:00 PM </div>
+                <div class="mi" style="font-weight: 600; color: #d4d0d0; background: var(--pur2); padding: 4px 10px; border-radius: 8px; margin-left: 7.5rem; text-align: center;"> From ₱2,500
+                </div>
+            </button>
+
+            <button class="card" popovertarget="m2" data-id="2" data-c="Sports" data-n="Fun Run Philippines" data-d="January 18, 2027" data-t="5:00 AM – 10:00 AM" data-v="SM MOA Arena, Pasay" data-p="600" >
+              <div class="img ev2"><div class="date">JAN<b>18</b></div></div>
+              <div class="b">
+                <span class="badge theme-warning">Sports</span>
+                <h4>Fun Run Philippines</h4>
+                <div class="mi"><i class="bi bi-geo-alt"></i> SM MOA Arena, Pasay </div>
+                <div class="mi"><i class="bi bi-clock"></i> 5:00 AM – 10:00 AM </div>
+                <div class="mi" style="font-weight: 600; color: #d4d0d0; background: var(--pur2); padding: 4px 11px; border-radius: 8px; margin-left: 8.3rem; text-align: center;"> From ₱600
+                </div>
+            </button>
+
+            <button class="card" popovertarget="m3" data-id="3" data-c="Sports" data-n="Manila Opens Tennis" data-d="January 24, 2027" data-t="8:00 AM – 6:00 PM" data-v="Rizal Memorial, Manila" data-p="900">
+              <div class="img ev3">
+                <div class="date">JAN<b>24</b></div>
+              </div>
+              <div class="b">
+                <span class="badge theme-warning">Sports</span>
+                <h4>Manila Opens Tennis</h4>
+                <div class="mi"><i class="bi bi-geo-alt"></i> Rizal Memorial, Manila </div>
+                <div class="mi"><i class="bi bi-clock"></i> 8:00 AM – 6:00 PM </div>
+                <div class="mi" style="font-weight: 600; color: #d4d0d0; background: var(--pur2); padding: 4px 11px; border-radius: 8px; margin-left: 8.3rem; text-align: center;"> From ₱600
+                </div>
+            </button>
+            
+            <button class="card" popovertarget="m4" data-id="4" data-c="Expo" data-n="Local Expo" data-d="January 31, 2027" data-t="10:00 AM – 7:00 PM" data-v="National Museum, Manila" data-p="150">
+              <div class="img ev4">
+                <div class="date">JAN<b>31</b></div>
+              </div>
+              <div class="b">
+                <span class="badge theme-primary">Expo</span>
+                <h4>Local Expo</h4>
+                <div class="mi"> <i class="bi bi-geo-alt"></i> National Museum, Manila </div>
+                <div class="mi"> <i class="bi bi-clock"></i> 10:00 AM – 7:00 PM </div>
+                <div class="mi" style="font-weight: 600; color: #d4d0d0; background: var(--pur2); padding: 4px 11px; border-radius: 8px; margin-left: 8.3rem; text-align: center;"> From ₱150
+                </div>
+            </button>
+            
+            <button class="card" popovertarget="m5" data-id="5" data-c="Conferences" data-n="Computer Education" data-d="February 5, 2027" data-t="9:00 AM – 5:00 PM" data-v="SMX Convention Center, Pasay" data-p="1200">
+              <div class="img ev5">
+                <div class="date">FEB<b>5</b></div>
+              </div>
+              <div class="b">
+                <span class="badge theme-info">Conferences</span>
+                <h4>Computer Education</h4>
+                <div class="mi"> <i class="bi bi-geo-alt"></i> SMX Convention Center, Pasay </div>
+                <div class="mi"> <i class="bi bi-clock"></i> 9:00 AM – 5:00 PM </div>
+                <div class="mi" style="font-weight: 600; color: #d4d0d0; background: var(--pur2); padding: 4px 10px; border-radius: 8px; margin-left: 7.5rem; text-align: center;"> From ₱2,500
+                </div>
+              </div>
+            </button>
+
+            <button class="card" popovertarget="m6" data-id="6" data-c="Concerts" data-n="Soul Tour: Wings" data-d="February 14, 2027" data-t="6:00 PM – 11:00 PM" data-v="SMDC Ground, Pasay" data-p="3200">
+              <div class="img ev6">
+                <div class="date">FEB<b>14</b></div>
+              </div>
+              <div class="b">
+                <span class="badge theme-inverse">Concerts</span>
+                <h4>Soul Tour: Wings</h4>
+                <div class="mi"> <i class="bi bi-geo-alt"></i> SMDC Ground, Pasay </div>
+                <div class="mi"> <i class="bi bi-clock"></i> 6:00 PM – 11:00 PM </div>
+                <div class="mi" style="font-weight: 600; color: #d4d0d0; background: var(--pur2); padding: 4px 10px; border-radius: 8px; margin-left: 7.5rem; text-align: center;"> From ₱3,200
+                </div>
+              </div>
+            </button>
+
+            <button class="card" popovertarget="m7" data-id="7" data-c="Sports" data-n="U-Games 2026" data-d="February 20, 2027" data-t="8:00 AM – 5:00 PM" data-v="MCC Stadium, Pampanga" data-p="250" >
+              <div class="img ev7">
+                <div class="date">FEB<b>20</b></div>
+              </div>
+              <div class="b">
+                <span class="badge theme-warning">Sports</span>
+                <h4>U-Games 2026</h4>
+                <div class="mi"> <i class="bi bi-geo-alt"></i> MCC Stadium, Pampanga </div>
+                <div class="mi"> <i class="bi bi-clock"></i> 8:00 AM – 5:00 PM </div>
+                <div class="mi" style="font-weight: 600; color: #d4d0d0; background: var(--pur2); padding: 4px 11px; border-radius: 8px; margin-left: 8.3rem; text-align: center;"> From ₱150
+                </div>
+              </div>
+            </button>
+
+            <button class="card" popovertarget="m8" data-id="8" data-c="Expo" data-n="Pokémon Event" data-d="February 27, 2027" data-t="10:00 AM – 8:00 PM" data-v="IEC Convention Center, Bañz" data-p="450" >
+              <div class="img ev8">
+                <div class="date">FEB<b>27</b></div>
+              </div>
+              <div class="b">
+                <span class="badge theme-primary">Expo</span>
+                <h4>Pokémon Event</h4>
+                <div class="mi"> <i class="bi bi-geo-alt"></i> IEC Convention Center, Bañz </div>
+                <div class="mi"> <i class="bi bi-clock"></i> 10:00 AM – 8:00 PM </div>
+                <div class="mi" style="font-weight: 600; color: #d4d0d0; background: var(--pur2); padding: 4px 11px; border-radius: 8px; margin-left: 8.3rem; text-align: center;"> From ₱450
+                </div>
+              </div>
+            </button>
+          </div>
+        </section>
+        
+        <section>
+          <input class="sr" type="checkbox" id="more" />
+          <div class="head">
+            <h2>What attendees say</h2>
+            <label class="btn o" for="more"
+              ><span class="m">Show more</span
+              ><span class="l">Show less</span></label
+            >
+          </div>
+
+          <div class="reviews">
+            <div class="pic ev2" id="rev-pic">
+              <div>
+                <h3>FUN RUN PHILIPPINES</h3>
+                <p>SM MOA ARENA <br> MARCH 01, 2026 | 9 AM</p>
+              </div>
+            </div>
+
+            <button class="next review-panel" id="rev-next"><i class="bi bi-arrow-right"></i></button>
+
+            <div class="review-panel">
+              <div class="review-top">
+                <button id="rev-more"> Show more <i class="bi bi-arrow-right"></i>
+                  <button>
+                </div>
+                
+              <div class="review-list" id="review-list">
+
+                <div>
+                  <div class="stars">★★★★★</div>
+                  <p>"Great route and a great crowd. Water stations were everywhere and check-in took two minutes."</p>
+                  <div class="who">
+                    <div class="initial">J</div>
+                    <div><b>Janna Morgan</b><br /><small>03/05/2026</small></div>
+                  </div>
+                </div>
+
+                <div>
+                  <div class="stars">★★★★★</div>
+                  <p>"Easy booking and a clear schedule. I knew exactly when to arrive and where to go."</p>
+                  <div class="who">
+                    <div class="initial">N</div>
+                    <div><b>Nand Alamillo</b><br /><small>03/07/2026</small></div>
+                  </div>
+                </div>
+
+                <div>
+                  <div class="stars">★★★★★</div>
+                  <p>"Best event I attended this year. Staff were friendly and the venue was well organised."</p>
+                  <div class="who">
+                    <div class="initial">M</div>
+                    <div><b>Marky Lim</b><br /><small>03/08/2026</small></div>
+                  </div>
+                </div>
+
+
+                <div>
+                  <div class="stars">★★★★★</div>
+                  <p>"Tickets showed up instantly in my account. No printing, no queue."</p>
+                  <div class="who">
+                    <div class="initial">A</div>
+                    <div><b>Ana Reyes</b><br /><small>03/10/2026</small></div>
+                  </div>
+              </div>
+
+                <div>
+                  <div class="stars">★★★★★</div>
+                  <p>"Loved the variety. I found a conference and an expo on the same weekend."</p>
+                  <div class="who">
+                    <div class="initial">P</div>
+                    <div><b>Paolo Cruz</b><br /><small>03/12/2026</small></div>
+                  </div>
+                </div>
+                
+                <div>
+                  <div class="stars">★★★★★</div>
+                  <p>"Clean app, simple booking, and worked perfectly."</p>
+                  <div class="who">
+                    <div class="initial">M</div>
+                    <div><b>Mika Santos</b><br /><small>03/14/2026</small></div>
+                  </div>
+                </div>
+
+              </div>
+            </div>
+
+          
+
+            
+          </div>
+
+
+
+
+          <!-- <div class="rev">
+            <div class="rv">
+              <div class="star">★★★★★</div>
+              <p style="margin-top: 6px; font-size: 14px">
+                Great route, great crowd. Water stations were everywhere and
+                check-in took two minutes.
+              </p>
+              <div class="who">
+                <div class="av">J</div>
+                <div><b>Janna Morgan</b><br /><small>03/05/2026</small></div>
+              </div>
+            </div>
+            <div class="rv">
+              <div class="star">★★★★★</div>
+              <p style="margin-top: 6px; font-size: 14px">
+                Easy booking and a clear schedule. I knew exactly when to arrive
+                and where to go.
+              </p>
+              <div class="who">
+                <div class="av">N</div>
+                <div><b>Nand Alamillo</b><br /><small>03/07/2026</small></div>
+              </div>
+            </div>
+            <div class="rv">
+              <div class="star">★★★★★</div>
+              <p style="margin-top: 6px; font-size: 14px">
+                Best event I attended this year. Staff were friendly and the
+                venue was well organised.
+              </p>
+              <div class="who">
+                <div class="av">M</div>
+                <div><b>Marky Lim</b><br /><small>03/08/2026</small></div>
+              </div>
+            </div>
+            <div class="rv x">
+              <div class="star">★★★★★</div>
+              <p style="margin-top: 6px; font-size: 14px">
+                Tickets showed up instantly in my account. No printing, no
+                queue.
+              </p>
+              <div class="who">
+                <div class="av">A</div>
+                <div><b>Ana Reyes</b><br /><small>03/10/2026</small></div>
+              </div>
+            </div>
+            <div class="rv x">
+              <div class="star">★★★★★</div>
+              <p style="margin-top: 6px; font-size: 14px">
+                Loved the variety. I found a conference and an expo on the same
+                weekend.
+              </p>
+              <div class="who">
+                <div class="av">P</div>
+                <div><b>Paolo Cruz</b><br /><small>03/12/2026</small></div>
+              </div>
+            </div>
+          </div> -->
+
+        </section>
+
+      </div>
+
+      <!-- EVENTS -->
+      <div class="page" id="events">
+        <section>
+          <h2>Events</h2>
+          <p class="sub">Filter by type or search by name, venue or artist.</p>
+          <div class="head">
+            <div class="chips" style="margin: 0">
+              <label class="chip" for="f-All">All</label>
+              <label class="chip" for="f-Sports">Sports</label>
+              <label class="chip" for="f-Conferences">Conferences</label>
+              <label class="chip" for="f-Concerts">Concerts</label>
+              <label class="chip" for="f-Expo">Expo</label>
+            </div>
+            <input
+              class="search"
+              id="q"
+              placeholder="Search events"
+              aria-label="Search events"
+            />
+          </div>
+          <div class="grid">
+            <button
+              class="card"
+              popovertarget="m1"
+              data-id="1"
+              data-c="Concerts"
+              data-n="A Theatre Tour"
+              data-d="December 12, 2026"
+              data-t="5:00 PM – 10:00 PM"
+              data-v="SM MOA Arena, Pasay"
+              data-p="2500"
+            >
+              <div class="img ev1">
+                <div class="date">DEC<b>12</b></div>
+              </div>
+              <div class="b">
+                <span class="tag">Concerts</span>
+                <h4>A Theatre Tour</h4>
+                <div class="mi">
+                  SM MOA Arena, Pasay
+                </div>
+                <div class="mi">
+                  5:00 PM – 10:00 PM
+                </div>
+                <div class="mi" style="font-weight: 600; color: #111">
+                From ₱2,500
+                </div>
+              </div></button
+            ><button
+              class="card"
+              popovertarget="m2"
+              data-id="2"
+              data-c="Sports"
+              data-n="Fun Run Philippines"
+              data-d="January 18, 2027"
+              data-t="5:00 AM – 10:00 AM"
+              data-v="SM MOA Arena, Pasay"
+              data-p="600"
+            >
+              <div class="img ev2">
+                <div class="date">JAN<b>18</b></div>
+              </div>
+              <div class="b">
+                <span class="tag">Sports</span>
+                <h4>Fun Run Philippines</h4>
+                <div class="mi">
+                  SM MOA Arena, Pasay
+                </div>
+                <div class="mi">
+                  5:00 AM – 10:00 AM
+                </div>
+                <div class="mi" style="font-weight: 600; color: #111">
+                From ₱600
+                </div>
+              </div></button
+            ><button
+              class="card"
+              popovertarget="m3"
+              data-id="3"
+              data-c="Sports"
+              data-n="Manila Opens Tennis"
+              data-d="January 24, 2027"
+              data-t="8:00 AM – 6:00 PM"
+              data-v="Rizal Memorial, Manila"
+              data-p="900"
+            >
+              <div class="img ev3">
+                <div class="date">JAN<b>24</b></div>
+              </div>
+              <div class="b">
+                <span class="tag">Sports</span>
+                <h4>Manila Opens Tennis</h4>
+                <div class="mi">
+                  Rizal Memorial, Manila
+                </div>
+                <div class="mi">
+                  8:00 AM – 6:00 PM
+                </div>
+                <div class="mi" style="font-weight: 600; color: #111">
+                From ₱900
+                </div>
+              </div></button
+            ><button
+              class="card"
+              popovertarget="m4"
+              data-id="4"
+              data-c="Expo"
+              data-n="Local Expo"
+              data-d="January 31, 2027"
+              data-t="10:00 AM – 7:00 PM"
+              data-v="National Museum, Manila"
+              data-p="150"
+            >
+              <div class="img ev4">
+                <div class="date">JAN<b>31</b></div>
+              </div>
+              <div class="b">
+                <span class="tag">Expo</span>
+                <h4>Local Expo</h4>
+                <div class="mi">
+                  National Museum, Manila
+                </div>
+                <div class="mi">
+                  10:00 AM – 7:00 PM
+                </div>
+                <div class="mi" style="font-weight: 600; color: #111">
+                From ₱150
+                </div>
+              </div></button
+            ><button
+              class="card"
+              popovertarget="m5"
+              data-id="5"
+              data-c="Conferences"
+              data-n="Computer Education"
+              data-d="February 5, 2027"
+              data-t="9:00 AM – 5:00 PM"
+              data-v="SMX Convention Center, Pasay"
+              data-p="1200"
+            >
+              <div class="img ev5">
+                <div class="date">FEB<b>5</b></div>
+              </div>
+              <div class="b">
+                <span class="tag">Conferences</span>
+                <h4>Computer Education</h4>
+                <div class="mi">
+                  SMX Convention Center, Pasay
+                </div>
+                <div class="mi">
+                  9:00 AM – 5:00 PM
+                </div>
+                <div class="mi" style="font-weight: 600; color: #111">
+                From ₱1,200
+                </div>
+              </div></button
+            ><button
+              class="card"
+              popovertarget="m6"
+              data-id="6"
+              data-c="Concerts"
+              data-n="Soul Tour: Wings"
+              data-d="February 14, 2027"
+              data-t="6:00 PM – 11:00 PM"
+              data-v="SMDC Ground, Pasay"
+              data-p="3200"
+            >
+              <div class="img ev6">
+                <div class="date">FEB<b>14</b></div>
+              </div>
+              <div class="b">
+                <span class="tag">Concerts</span>
+                <h4>Soul Tour: Wings</h4>
+                <div class="mi">
+                  SMDC Ground, Pasay
+                </div>
+                <div class="mi">
+                  6:00 PM – 11:00 PM
+                </div>
+                <div class="mi" style="font-weight: 600; color: #111">
+                From ₱3,200
+                </div>
+              </div></button
+            ><button
+              class="card"
+              popovertarget="m7"
+              data-id="7"
+              data-c="Sports"
+              data-n="U-Games 2026"
+              data-d="February 20, 2027"
+              data-t="8:00 AM – 5:00 PM"
+              data-v="MCC Stadium, Pampanga"
+              data-p="250"
+            >
+              <div class="img ev7">
+                <div class="date">FEB<b>20</b></div>
+              </div>
+              <div class="b">
+                <span class="tag">Sports</span>
+                <h4>U-Games 2026</h4>
+                <div class="mi">
+                  MCC Stadium, Pampanga
+                </div>
+                <div class="mi">
+                  8:00 AM – 5:00 PM
+                </div>
+                <div class="mi" style="font-weight: 600; color: #111">
+                From ₱250
+                </div>
+              </div></button
+            ><button
+              class="card"
+              popovertarget="m8"
+              data-id="8"
+              data-c="Expo"
+              data-n="Pokémon Event"
+              data-d="February 27, 2027"
+              data-t="10:00 AM – 8:00 PM"
+              data-v="IEC Convention Center, Bañz"
+              data-p="450"
+            >
+              <div class="img ev8">
+                <div class="date">FEB<b>27</b></div>
+              </div>
+              <div class="b">
+                <span class="tag">Expo</span>
+                <h4>Pokémon Event</h4>
+                <div class="mi">
+                  IEC Convention Center, Bañz
+                </div>
+                <div class="mi">
+                  10:00 AM – 8:00 PM
+                </div>
+                <div class="mi" style="font-weight: 600; color: #111">
+                From ₱450
+                </div>
+              </div></button
+            ><button
+              class="card"
+              popovertarget="m9"
+              data-id="9"
+              data-c="Conferences"
+              data-n="Joint-Venture AI"
+              data-d="March 6, 2027"
+              data-t="9:00 AM – 4:00 PM"
+              data-v="Conference Center, Taguig"
+              data-p="1800"
+            >
+              <div class="img ev9">
+                <div class="date">MAR<b>6</b></div>
+              </div>
+              <div class="b">
+                <span class="tag">Conferences</span>
+                <h4>Joint-Venture AI</h4>
+                <div class="mi">
+                  Conference Center, Taguig
+                </div>
+                <div class="mi">
+                  9:00 AM – 4:00 PM
+                </div>
+                <div class="mi" style="font-weight: 600; color: #111">
+                From ₱1,800
+                </div>
+              </div></button
+            ><button
+              class="card"
+              popovertarget="m10"
+              data-id="10"
+              data-c="Concerts"
+              data-n="Persona: Three Ent-t"
+              data-d="March 13, 2027"
+              data-t="7:00 PM – 11:00 PM"
+              data-v="SM MOA Arena, Pasay"
+              data-p="2800"
+            >
+              <div class="img ev10">
+                <div class="date">MAR<b>13</b></div>
+              </div>
+              <div class="b">
+                <span class="tag">Concerts</span>
+                <h4>Persona: Three Ent-t</h4>
+                <div class="mi">
+                  SM MOA Arena, Pasay
+                </div>
+                <div class="mi">
+                  7:00 PM – 11:00 PM
+                </div>
+                <div class="mi" style="font-weight: 600; color: #111">
+                From ₱2,800
+                </div>
+              </div>
+            </button>
+          </div>
+          <div class="none">
+            No events match your search. Try another category or clear the
+            search.
+          </div>
+        </section>
+      </div>
+
+      <!-- ABOUT -->
+      <div class="page" id="about">
+        <section>
+          <h2>About Evently</h2>
+          <p class="sub">Find it. Book it. Show up.</p>
+          <div class="about">
+            <p>
+              Evently brings sports, conferences, concerts and expos into one
+              place. Browse what is coming up, pick your tickets and keep every
+              booking in your Attendance page.
+            </p>
+            <p style="margin-top: 12px">
+              Organisers get a clear way to reach attendees, and attendees get a
+              ticket they can show at the gate. No printing, no lost
+              confirmations.
+            </p>
+          </div>
+          <div class="team">
+            <div class="tm">
+              <div class="ph tm1"><span>FB</span></div>
+              <p>Fernando Basibas</p>
+            </div>
+            <div class="tm">
+              <div class="ph tm2"><span>SA</span></div>
+              <p>Stanly Amoyo</p>
+            </div>
+            <div class="tm">
+              <div class="ph tm3"><span>JE</span></div>
+              <p>Justin Egana</p>
+            </div>
+            <div class="tm">
+              <div class="ph tm4"><span>MD</span></div>
+              <p>Marky Denueva</p>
+            </div>
+          </div>
+        </section>
+      </div>
+
+      <!-- ATTENDANCE -->
+      <div class="page" id="attendance">
+        <section>
+          <h2>Attendance</h2>
+          <p class="sub">Your tickets. Show the code at the gate.</p>
+          <div id="tickets">
+            <div class="empty"><p>You have no tickets yet.</p></div>
+          </div>
+        </section>
+      </div>
+    </main>
+
+    <footer>
+      <div class="fin">
+        <div>
+          <div class="logo"><i></i>EVENTLY</div>
+          <p>+63 995 - 553 - 1836</p>
+        </div>
+        <div>
+          <h5>Evently</h5>
+          <a href="#home">Home</a><a href="#events">Events</a
+          ><a href="#about">About us</a><a href="#attendance">Attendance</a>
+        </div>
+        <div>
+          <h5>Events</h5>
+          <a href="#events" data-cat="Sports">Sports</a
+          ><a href="#events" data-cat="Conferences">Conferences</a
+          ><a href="#events" data-cat="Concerts">Concerts</a
+          ><a href="#events" data-cat="Expo">Expo</a>
+        </div>
+        <div>
+          <h5>Contact</h5>
+          <p>Email</p>
+          <p>X</p>
+          <p>YouTube</p>
+          <p>Instagram</p>
+          <p>LinkedIn</p>
+        </div>
+        <form
+          class="msg"
+          action="mailto:hello@evently.ph"
+          method="post"
+          enctype="text/plain"
+        >
+          <textarea
+            name="message"
+            placeholder="Type your message…"
+            required
+          ></textarea
+          ><input
+            type="email"
+            name="email"
+            placeholder="Your email"
+            required
+          /><button class="btn">Send message</button>
+        </form>
+      </div>
+      <p class="copy">© 2026 Evently. All rights reserved.</p>
+    </footer>
+
+    <!-- Booking pop-ups (one per event) -->
+    <div popover id="m1" class="modal">
+      <div class="img ev1"></div>
+      <h3>A Theatre Tour</h3>
+      <p class="sub" style="margin: 0">Rex Orange County</p>
+      <div class="row">
+        <svg viewBox="0 0 24 24">
+          <rect x="3" y="4" width="18" height="18" rx="2" />
+          <path d="M16 2v4M8 2v4M3 10h18" /></svg
+        >December 12, 2026 | 5:00 PM – 10:00 PM
+      </div>
+      <div class="row">
+        <svg viewBox="0 0 24 24">
+          <path d="M12 22s8-7 8-13a8 8 0 10-16 0c0 6 8 13 8 13z" />
+          <circle cx="12" cy="9" r="3" /></svg
+        >SM MOA Arena, Pasay
+      </div>
+      <div class="row">
+        <svg viewBox="0 0 24 24">
+          <path d="M3 9a3 3 0 000 6v3h18v-3a3 3 0 010-6V6H3z" /></svg
+        >1,934 tickets left
+      </div>
+      <form class="book" data-id="1">
+        <label>Full name<input name="who" required autocomplete="name" /></label
+        ><label
+          >Email<input name="email" type="email" required autocomplete="email"
+        /></label>
+        <div class="qty">
+          <span>Quantity</span>
+          <div class="qgrp">
+            <div class="pills">
+              <input
+                class="sr"
+                type="radio"
+                name="qty"
+                id="q1-1"
+                value="1"
+                checked
+              /><label for="q1-1">1</label
+              ><input
+                class="sr"
+                type="radio"
+                name="qty"
+                id="q1-2"
+                value="2"
+              /><label for="q1-2">2</label
+              ><input
+                class="sr"
+                type="radio"
+                name="qty"
+                id="q1-3"
+                value="3"
+              /><label for="q1-3">3</label
+              ><input
+                class="sr"
+                type="radio"
+                name="qty"
+                id="q1-4"
+                value="4"
+              /><label for="q1-4">4</label
+              ><input
+                class="sr"
+                type="radio"
+                name="qty"
+                id="q1-5"
+                value="5"
+              /><label for="q1-5">5</label>
+            </div>
+            <span class="tot"
+              ><b class="t1">₱2,500</b><b class="t2">₱5,000</b
+              ><b class="t3">₱7,500</b><b class="t4">₱10,000</b
+              ><b class="t5">₱12,500</b></span
+            >
+          </div>
+        </div>
+        <button class="btn g" style="padding: 11px">Confirm booking</button
+        ><button
+          type="button"
+          class="btn o"
+          popovertarget="m1"
+          popovertargetaction="hide"
+        >
+          Close
+        </button>
+      </form>
+    </div>
+    <div popover id="m2" class="modal">
+      <div class="img ev2"></div>
+      <h3>Fun Run Philippines</h3>
+      <p class="sub" style="margin: 0">Evently Sports</p>
+      <div class="row">
+        <svg viewBox="0 0 24 24">
+          <rect x="3" y="4" width="18" height="18" rx="2" />
+          <path d="M16 2v4M8 2v4M3 10h18" /></svg
+        >January 18, 2027 | 5:00 AM – 10:00 AM
+      </div>
+      <div class="row">
+        <svg viewBox="0 0 24 24">
+          <path d="M12 22s8-7 8-13a8 8 0 10-16 0c0 6 8 13 8 13z" />
+          <circle cx="12" cy="9" r="3" /></svg
+        >SM MOA Arena, Pasay
+      </div>
+      <div class="row">
+        <svg viewBox="0 0 24 24">
+          <path d="M3 9a3 3 0 000 6v3h18v-3a3 3 0 010-6V6H3z" /></svg
+        >820 tickets left
+      </div>
+      <form class="book" data-id="2">
+        <label>Full name<input name="who" required autocomplete="name" /></label
+        ><label
+          >Email<input name="email" type="email" required autocomplete="email"
+        /></label>
+        <div class="qty">
+          <span>Quantity</span>
+          <div class="qgrp">
+            <div class="pills">
+              <input
+                class="sr"
+                type="radio"
+                name="qty"
+                id="q2-1"
+                value="1"
+                checked
+              /><label for="q2-1">1</label
+              ><input
+                class="sr"
+                type="radio"
+                name="qty"
+                id="q2-2"
+                value="2"
+              /><label for="q2-2">2</label
+              ><input
+                class="sr"
+                type="radio"
+                name="qty"
+                id="q2-3"
+                value="3"
+              /><label for="q2-3">3</label
+              ><input
+                class="sr"
+                type="radio"
+                name="qty"
+                id="q2-4"
+                value="4"
+              /><label for="q2-4">4</label
+              ><input
+                class="sr"
+                type="radio"
+                name="qty"
+                id="q2-5"
+                value="5"
+              /><label for="q2-5">5</label>
+            </div>
+            <span class="tot"
+              ><b class="t1">₱600</b><b class="t2">₱1,200</b
+              ><b class="t3">₱1,800</b><b class="t4">₱2,400</b
+              ><b class="t5">₱3,000</b></span
+            >
+          </div>
+        </div>
+        <button class="btn g" style="padding: 11px">Confirm booking</button
+        ><button
+          type="button"
+          class="btn o"
+          popovertarget="m2"
+          popovertargetaction="hide"
+        >
+          Close
+        </button>
+      </form>
+    </div>
+    <div popover id="m3" class="modal">
+      <div class="img ev3"></div>
+      <h3>Manila Opens Tennis</h3>
+      <p class="sub" style="margin: 0">Philippine Tennis Assn.</p>
+      <div class="row">
+        <svg viewBox="0 0 24 24">
+          <rect x="3" y="4" width="18" height="18" rx="2" />
+          <path d="M16 2v4M8 2v4M3 10h18" /></svg
+        >January 24, 2027 | 8:00 AM – 6:00 PM
+      </div>
+      <div class="row">
+        <svg viewBox="0 0 24 24">
+          <path d="M12 22s8-7 8-13a8 8 0 10-16 0c0 6 8 13 8 13z" />
+          <circle cx="12" cy="9" r="3" /></svg
+        >Rizal Memorial, Manila
+      </div>
+      <div class="row">
+        <svg viewBox="0 0 24 24">
+          <path d="M3 9a3 3 0 000 6v3h18v-3a3 3 0 010-6V6H3z" /></svg
+        >640 tickets left
+      </div>
+      <form class="book" data-id="3">
+        <label>Full name<input name="who" required autocomplete="name" /></label
+        ><label
+          >Email<input name="email" type="email" required autocomplete="email"
+        /></label>
+        <div class="qty">
+          <span>Quantity</span>
+          <div class="qgrp">
+            <div class="pills">
+              <input
+                class="sr"
+                type="radio"
+                name="qty"
+                id="q3-1"
+                value="1"
+                checked
+              /><label for="q3-1">1</label
+              ><input
+                class="sr"
+                type="radio"
+                name="qty"
+                id="q3-2"
+                value="2"
+              /><label for="q3-2">2</label
+              ><input
+                class="sr"
+                type="radio"
+                name="qty"
+                id="q3-3"
+                value="3"
+              /><label for="q3-3">3</label
+              ><input
+                class="sr"
+                type="radio"
+                name="qty"
+                id="q3-4"
+                value="4"
+              /><label for="q3-4">4</label
+              ><input
+                class="sr"
+                type="radio"
+                name="qty"
+                id="q3-5"
+                value="5"
+              /><label for="q3-5">5</label>
+            </div>
+            <span class="tot"
+              ><b class="t1">₱900</b><b class="t2">₱1,800</b
+              ><b class="t3">₱2,700</b><b class="t4">₱3,600</b
+              ><b class="t5">₱4,500</b></span
+            >
+          </div>
+        </div>
+        <button class="btn g" style="padding: 11px">Confirm booking</button
+        ><button
+          type="button"
+          class="btn o"
+          popovertarget="m3"
+          popovertargetaction="hide"
+        >
+          Close
+        </button>
+      </form>
+    </div>
+    <div popover id="m4" class="modal">
+      <div class="img ev4"></div>
+      <h3>Local Expo</h3>
+      <p class="sub" style="margin: 0">Manila Expo Council</p>
+      <div class="row">
+        <svg viewBox="0 0 24 24">
+          <rect x="3" y="4" width="18" height="18" rx="2" />
+          <path d="M16 2v4M8 2v4M3 10h18" /></svg
+        >January 31, 2027 | 10:00 AM – 7:00 PM
+      </div>
+      <div class="row">
+        <svg viewBox="0 0 24 24">
+          <path d="M12 22s8-7 8-13a8 8 0 10-16 0c0 6 8 13 8 13z" />
+          <circle cx="12" cy="9" r="3" /></svg
+        >National Museum, Manila
+      </div>
+      <div class="row">
+        <svg viewBox="0 0 24 24">
+          <path d="M3 9a3 3 0 000 6v3h18v-3a3 3 0 010-6V6H3z" /></svg
+        >2,400 tickets left
+      </div>
+      <form class="book" data-id="4">
+        <label>Full name<input name="who" required autocomplete="name" /></label
+        ><label
+          >Email<input name="email" type="email" required autocomplete="email"
+        /></label>
+        <div class="qty">
+          <span>Quantity</span>
+          <div class="qgrp">
+            <div class="pills">
+              <input
+                class="sr"
+                type="radio"
+                name="qty"
+                id="q4-1"
+                value="1"
+                checked
+              /><label for="q4-1">1</label
+              ><input
+                class="sr"
+                type="radio"
+                name="qty"
+                id="q4-2"
+                value="2"
+              /><label for="q4-2">2</label
+              ><input
+                class="sr"
+                type="radio"
+                name="qty"
+                id="q4-3"
+                value="3"
+              /><label for="q4-3">3</label
+              ><input
+                class="sr"
+                type="radio"
+                name="qty"
+                id="q4-4"
+                value="4"
+              /><label for="q4-4">4</label
+              ><input
+                class="sr"
+                type="radio"
+                name="qty"
+                id="q4-5"
+                value="5"
+              /><label for="q4-5">5</label>
+            </div>
+            <span class="tot"
+              ><b class="t1">₱150</b><b class="t2">₱300</b><b class="t3">₱450</b
+              ><b class="t4">₱600</b><b class="t5">₱750</b></span
+            >
+          </div>
+        </div>
+        <button class="btn g" style="padding: 11px">Confirm booking</button
+        ><button
+          type="button"
+          class="btn o"
+          popovertarget="m4"
+          popovertargetaction="hide"
+        >
+          Close
+        </button>
+      </form>
+    </div>
+    <div popover id="m5" class="modal">
+      <div class="img ev5"></div>
+      <h3>Computer Education</h3>
+      <p class="sub" style="margin: 0">PH Tech Educators</p>
+      <div class="row">
+        <svg viewBox="0 0 24 24">
+          <rect x="3" y="4" width="18" height="18" rx="2" />
+          <path d="M16 2v4M8 2v4M3 10h18" /></svg
+        >February 5, 2027 | 9:00 AM – 5:00 PM
+      </div>
+      <div class="row">
+        <svg viewBox="0 0 24 24">
+          <path d="M12 22s8-7 8-13a8 8 0 10-16 0c0 6 8 13 8 13z" />
+          <circle cx="12" cy="9" r="3" /></svg
+        >SMX Convention Center, Pasay
+      </div>
+      <div class="row">
+        <svg viewBox="0 0 24 24">
+          <path d="M3 9a3 3 0 000 6v3h18v-3a3 3 0 010-6V6H3z" /></svg
+        >300 tickets left
+      </div>
+      <form class="book" data-id="5">
+        <label>Full name<input name="who" required autocomplete="name" /></label
+        ><label
+          >Email<input name="email" type="email" required autocomplete="email"
+        /></label>
+        <div class="qty">
+          <span>Quantity</span>
+          <div class="qgrp">
+            <div class="pills">
+              <input
+                class="sr"
+                type="radio"
+                name="qty"
+                id="q5-1"
+                value="1"
+                checked
+              /><label for="q5-1">1</label
+              ><input
+                class="sr"
+                type="radio"
+                name="qty"
+                id="q5-2"
+                value="2"
+              /><label for="q5-2">2</label
+              ><input
+                class="sr"
+                type="radio"
+                name="qty"
+                id="q5-3"
+                value="3"
+              /><label for="q5-3">3</label
+              ><input
+                class="sr"
+                type="radio"
+                name="qty"
+                id="q5-4"
+                value="4"
+              /><label for="q5-4">4</label
+              ><input
+                class="sr"
+                type="radio"
+                name="qty"
+                id="q5-5"
+                value="5"
+              /><label for="q5-5">5</label>
+            </div>
+            <span class="tot"
+              ><b class="t1">₱1,200</b><b class="t2">₱2,400</b
+              ><b class="t3">₱3,600</b><b class="t4">₱4,800</b
+              ><b class="t5">₱6,000</b></span
+            >
+          </div>
+        </div>
+        <button class="btn g" style="padding: 11px">Confirm booking</button
+        ><button
+          type="button"
+          class="btn o"
+          popovertarget="m5"
+          popovertargetaction="hide"
+        >
+          Close
+        </button>
+      </form>
+    </div>
+    <div popover id="m6" class="modal">
+      <div class="img ev6"></div>
+      <h3>Soul Tour: Wings</h3>
+      <p class="sub" style="margin: 0">Wings Live</p>
+      <div class="row">
+        <svg viewBox="0 0 24 24">
+          <rect x="3" y="4" width="18" height="18" rx="2" />
+          <path d="M16 2v4M8 2v4M3 10h18" /></svg
+        >February 14, 2027 | 6:00 PM – 11:00 PM
+      </div>
+      <div class="row">
+        <svg viewBox="0 0 24 24">
+          <path d="M12 22s8-7 8-13a8 8 0 10-16 0c0 6 8 13 8 13z" />
+          <circle cx="12" cy="9" r="3" /></svg
+        >SMDC Ground, Pasay
+      </div>
+      <div class="row">
+        <svg viewBox="0 0 24 24">
+          <path d="M3 9a3 3 0 000 6v3h18v-3a3 3 0 010-6V6H3z" /></svg
+        >1,100 tickets left
+      </div>
+      <form class="book" data-id="6">
+        <label>Full name<input name="who" required autocomplete="name" /></label
+        ><label
+          >Email<input name="email" type="email" required autocomplete="email"
+        /></label>
+        <div class="qty">
+          <span>Quantity</span>
+          <div class="qgrp">
+            <div class="pills">
+              <input
+                class="sr"
+                type="radio"
+                name="qty"
+                id="q6-1"
+                value="1"
+                checked
+              /><label for="q6-1">1</label
+              ><input
+                class="sr"
+                type="radio"
+                name="qty"
+                id="q6-2"
+                value="2"
+              /><label for="q6-2">2</label
+              ><input
+                class="sr"
+                type="radio"
+                name="qty"
+                id="q6-3"
+                value="3"
+              /><label for="q6-3">3</label
+              ><input
+                class="sr"
+                type="radio"
+                name="qty"
+                id="q6-4"
+                value="4"
+              /><label for="q6-4">4</label
+              ><input
+                class="sr"
+                type="radio"
+                name="qty"
+                id="q6-5"
+                value="5"
+              /><label for="q6-5">5</label>
+            </div>
+            <span class="tot"
+              ><b class="t1">₱3,200</b><b class="t2">₱6,400</b
+              ><b class="t3">₱9,600</b><b class="t4">₱12,800</b
+              ><b class="t5">₱16,000</b></span
+            >
+          </div>
+        </div>
+        <button class="btn g" style="padding: 11px">Confirm booking</button
+        ><button
+          type="button"
+          class="btn o"
+          popovertarget="m6"
+          popovertargetaction="hide"
+        >
+          Close
+        </button>
+      </form>
+    </div>
+    <div popover id="m7" class="modal">
+      <div class="img ev7"></div>
+      <h3>U-Games 2026</h3>
+      <p class="sub" style="margin: 0">University Sports League</p>
+      <div class="row">
+        <svg viewBox="0 0 24 24">
+          <rect x="3" y="4" width="18" height="18" rx="2" />
+          <path d="M16 2v4M8 2v4M3 10h18" /></svg
+        >February 20, 2027 | 8:00 AM – 5:00 PM
+      </div>
+      <div class="row">
+        <svg viewBox="0 0 24 24">
+          <path d="M12 22s8-7 8-13a8 8 0 10-16 0c0 6 8 13 8 13z" />
+          <circle cx="12" cy="9" r="3" /></svg
+        >MCC Stadium, Pampanga
+      </div>
+      <div class="row">
+        <svg viewBox="0 0 24 24">
+          <path d="M3 9a3 3 0 000 6v3h18v-3a3 3 0 010-6V6H3z" /></svg
+        >3,000 tickets left
+      </div>
+      <form class="book" data-id="7">
+        <label>Full name<input name="who" required autocomplete="name" /></label
+        ><label
+          >Email<input name="email" type="email" required autocomplete="email"
+        /></label>
+        <div class="qty">
+          <span>Quantity</span>
+          <div class="qgrp">
+            <div class="pills">
+              <input
+                class="sr"
+                type="radio"
+                name="qty"
+                id="q7-1"
+                value="1"
+                checked
+              /><label for="q7-1">1</label
+              ><input
+                class="sr"
+                type="radio"
+                name="qty"
+                id="q7-2"
+                value="2"
+              /><label for="q7-2">2</label
+              ><input
+                class="sr"
+                type="radio"
+                name="qty"
+                id="q7-3"
+                value="3"
+              /><label for="q7-3">3</label
+              ><input
+                class="sr"
+                type="radio"
+                name="qty"
+                id="q7-4"
+                value="4"
+              /><label for="q7-4">4</label
+              ><input
+                class="sr"
+                type="radio"
+                name="qty"
+                id="q7-5"
+                value="5"
+              /><label for="q7-5">5</label>
+            </div>
+            <span class="tot"
+              ><b class="t1">₱250</b><b class="t2">₱500</b><b class="t3">₱750</b
+              ><b class="t4">₱1,000</b><b class="t5">₱1,250</b></span
+            >
+          </div>
+        </div>
+        <button class="btn g" style="padding: 11px">Confirm booking</button
+        ><button
+          type="button"
+          class="btn o"
+          popovertarget="m7"
+          popovertargetaction="hide"
+        >
+          Close
+        </button>
+      </form>
+    </div>
+    <div popover id="m8" class="modal">
+      <div class="img ev8"></div>
+      <h3>Pokémon Event</h3>
+      <p class="sub" style="margin: 0">Poké Manila</p>
+      <div class="row">
+        <svg viewBox="0 0 24 24">
+          <rect x="3" y="4" width="18" height="18" rx="2" />
+          <path d="M16 2v4M8 2v4M3 10h18" /></svg
+        >February 27, 2027 | 10:00 AM – 8:00 PM
+      </div>
+      <div class="row">
+        <svg viewBox="0 0 24 24">
+          <path d="M12 22s8-7 8-13a8 8 0 10-16 0c0 6 8 13 8 13z" />
+          <circle cx="12" cy="9" r="3" /></svg
+        >IEC Convention Center, Bañz
+      </div>
+      <div class="row">
+        <svg viewBox="0 0 24 24">
+          <path d="M3 9a3 3 0 000 6v3h18v-3a3 3 0 010-6V6H3z" /></svg
+        >900 tickets left
+      </div>
+      <form class="book" data-id="8">
+        <label>Full name<input name="who" required autocomplete="name" /></label
+        ><label
+          >Email<input name="email" type="email" required autocomplete="email"
+        /></label>
+        <div class="qty">
+          <span>Quantity</span>
+          <div class="qgrp">
+            <div class="pills">
+              <input
+                class="sr"
+                type="radio"
+                name="qty"
+                id="q8-1"
+                value="1"
+                checked
+              /><label for="q8-1">1</label
+              ><input
+                class="sr"
+                type="radio"
+                name="qty"
+                id="q8-2"
+                value="2"
+              /><label for="q8-2">2</label
+              ><input
+                class="sr"
+                type="radio"
+                name="qty"
+                id="q8-3"
+                value="3"
+              /><label for="q8-3">3</label
+              ><input
+                class="sr"
+                type="radio"
+                name="qty"
+                id="q8-4"
+                value="4"
+              /><label for="q8-4">4</label
+              ><input
+                class="sr"
+                type="radio"
+                name="qty"
+                id="q8-5"
+                value="5"
+              /><label for="q8-5">5</label>
+            </div>
+            <span class="tot"
+              ><b class="t1">₱450</b><b class="t2">₱900</b
+              ><b class="t3">₱1,350</b><b class="t4">₱1,800</b
+              ><b class="t5">₱2,250</b></span
+            >
+          </div>
+        </div>
+        <button class="btn g" style="padding: 11px">Confirm booking</button
+        ><button
+          type="button"
+          class="btn o"
+          popovertarget="m8"
+          popovertargetaction="hide"
+        >
+          Close
+        </button>
+      </form>
+    </div>
+    <div popover id="m9" class="modal">
+      <div class="img ev9"></div>
+      <h3>Joint-Venture AI</h3>
+      <p class="sub" style="margin: 0">Venture Labs PH</p>
+      <div class="row">
+        <svg viewBox="0 0 24 24">
+          <rect x="3" y="4" width="18" height="18" rx="2" />
+          <path d="M16 2v4M8 2v4M3 10h18" /></svg
+        >March 6, 2027 | 9:00 AM – 4:00 PM
+      </div>
+      <div class="row">
+        <svg viewBox="0 0 24 24">
+          <path d="M12 22s8-7 8-13a8 8 0 10-16 0c0 6 8 13 8 13z" />
+          <circle cx="12" cy="9" r="3" /></svg
+        >Conference Center, Taguig
+      </div>
+      <div class="row">
+        <svg viewBox="0 0 24 24">
+          <path d="M3 9a3 3 0 000 6v3h18v-3a3 3 0 010-6V6H3z" /></svg
+        >250 tickets left
+      </div>
+      <form class="book" data-id="9">
+        <label>Full name<input name="who" required autocomplete="name" /></label
+        ><label
+          >Email<input name="email" type="email" required autocomplete="email"
+        /></label>
+        <div class="qty">
+          <span>Quantity</span>
+          <div class="qgrp">
+            <div class="pills">
+              <input
+                class="sr"
+                type="radio"
+                name="qty"
+                id="q9-1"
+                value="1"
+                checked
+              /><label for="q9-1">1</label
+              ><input
+                class="sr"
+                type="radio"
+                name="qty"
+                id="q9-2"
+                value="2"
+              /><label for="q9-2">2</label
+              ><input
+                class="sr"
+                type="radio"
+                name="qty"
+                id="q9-3"
+                value="3"
+              /><label for="q9-3">3</label
+              ><input
+                class="sr"
+                type="radio"
+                name="qty"
+                id="q9-4"
+                value="4"
+              /><label for="q9-4">4</label
+              ><input
+                class="sr"
+                type="radio"
+                name="qty"
+                id="q9-5"
+                value="5"
+              /><label for="q9-5">5</label>
+            </div>
+            <span class="tot"
+              ><b class="t1">₱1,800</b><b class="t2">₱3,600</b
+              ><b class="t3">₱5,400</b><b class="t4">₱7,200</b
+              ><b class="t5">₱9,000</b></span
+            >
+          </div>
+        </div>
+        <button class="btn g" style="padding: 11px">Confirm booking</button
+        ><button
+          type="button"
+          class="btn o"
+          popovertarget="m9"
+          popovertargetaction="hide"
+        >
+          Close
+        </button>
+      </form>
+    </div>
+    <div popover id="m10" class="modal">
+      <div class="img ev10"></div>
+      <h3>Persona: Three Ent-t</h3>
+      <p class="sub" style="margin: 0">Persona Live</p>
+      <div class="row">
+        <svg viewBox="0 0 24 24">
+          <rect x="3" y="4" width="18" height="18" rx="2" />
+          <path d="M16 2v4M8 2v4M3 10h18" /></svg
+        >March 13, 2027 | 7:00 PM – 11:00 PM
+      </div>
+      <div class="row">
+        <svg viewBox="0 0 24 24">
+          <path d="M12 22s8-7 8-13a8 8 0 10-16 0c0 6 8 13 8 13z" />
+          <circle cx="12" cy="9" r="3" /></svg
+        >SM MOA Arena, Pasay
+      </div>
+      <div class="row">
+        <svg viewBox="0 0 24 24">
+          <path d="M3 9a3 3 0 000 6v3h18v-3a3 3 0 010-6V6H3z" /></svg
+        >1,500 tickets left
+      </div>
+      <form class="book" data-id="10">
+        <label>Full name<input name="who" required autocomplete="name" /></label
+        ><label
+          >Email<input name="email" type="email" required autocomplete="email"
+        /></label>
+        <div class="qty">
+          <span>Quantity</span>
+          <div class="qgrp">
+            <div class="pills">
+              <input
+                class="sr"
+                type="radio"
+                name="qty"
+                id="q10-1"
+                value="1"
+                checked
+              /><label for="q10-1">1</label
+              ><input
+                class="sr"
+                type="radio"
+                name="qty"
+                id="q10-2"
+                value="2"
+              /><label for="q10-2">2</label
+              ><input
+                class="sr"
+                type="radio"
+                name="qty"
+                id="q10-3"
+                value="3"
+              /><label for="q10-3">3</label
+              ><input
+                class="sr"
+                type="radio"
+                name="qty"
+                id="q10-4"
+                value="4"
+              /><label for="q10-4">4</label
+              ><input
+                class="sr"
+                type="radio"
+                name="qty"
+                id="q10-5"
+                value="5"
+              /><label for="q10-5">5</label>
+            </div>
+            <span class="tot"
+              ><b class="t1">₱2,800</b><b class="t2">₱5,600</b
+              ><b class="t3">₱8,400</b><b class="t4">₱11,200</b
+              ><b class="t5">₱14,000</b></span
+            >
+          </div>
+        </div>
+        <button class="btn g" style="padding: 11px">Confirm booking</button
+        ><button
+          type="button"
+          class="btn o"
+          popovertarget="m10"
+          popovertargetaction="hide"
+        >
+          Close
+        </button>
+      </form>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
