@@ -127,46 +127,30 @@
           <div class="feat">
             <div class="img ev1"></div>
             <div class="in">
-              <h3>A Theatre Tour</h3>
-              <div class="art"><i class="bi bi-person pe-2"></i>Rex Orange County</div>
-              <div class="art"><i class="bi bi-calendar pe-2"></i>December 12, 2026 | 5:00 PM</div>
-              <div class="art"><i class="bi bi-geo-alt pe-2"></i>SM MOA Arena, Pasay</div>
-              <div class="qty"><span><i class="bi bi-ticket pe-2"></i>Ticket quantity</span>
+                <h3>A Theatre Tour</h3>
+                <div class="art"><i class="bi bi-person pe-2"></i>Rex Orange County</div>
+                <div class="art"><i class="bi bi-calendar pe-2"></i>December 12, 2026 | 5:00 PM</div>
+                <div class="art"><i class="bi bi-geo-alt pe-2"></i>SM MOA Arena, Pasay</div>
+                
+                <div class="qty"><span>Quantity</span>
 
-                <div class="stepper">
-                  <button data-qty="-1">-</button>
-                  <span>1</span>
-                  <button data-qty="1">+</button>
-                </div>
-                <!-- <div class="qgrp">
-                  <div class="pills">
-                    <input class="sr" type="radio" name="fq" id="fq-1" value="1" checked/>
-                    <label for="fq-1">1</label>
-                    <input class="sr" type="radio" name="fq" id="fq-2" value="2"/>
-                    <label for="fq-2">2</label>
-                    <input class="sr" type="radio" name="fq" id="fq-3" value="3"/>
-                    <label for="fq-3">3</label>
-                    <input class="sr" type="radio" name="fq" id="fq-4" value="4"/>
-                    <label for="fq-4">4</label>
-                    <input class="sr" type="radio" name="fq" id="fq-5" value="5"/>
-                    <label for="fq-5">5</label>
+                  <div class="stepper">
+                    <button data-qty="-1">-</button>
+                    <span>1</span>
+                    <button data-qty="1">+</button>
                   </div>
-                  <span class="tot">
-                    <b class="t1">₱2,500</b><b class="t2">₱5,000</b>
-                    <b class="t3">₱7,500</b><b class="t4">₱10,000</b>
-                    <b class="t5">₱12,500</b>
-                  </span>
                   
-                </div> -->
-              </div>
-              <div class="pay">
-                <span class="muted">₱2,500 each</span>
-                <span class="total">₱2,500 each</span>
-              </div>
+                </div>
+
+                <div class="pay">
+                  <h6>Total</h6>
+                  <span class="total">₱2,500 each</span>
+                </div>
 
               <!-- <div class="row">₱2,500 each</div> -->
               <button class="btn g" popovertarget="m1" style="padding: 12px"><i class="bi bi-cart pe-3"></i>Buy tickets now
               </button>
+
             </div>
           </div>
         </section>
@@ -335,24 +319,28 @@
           <input class="sr" type="checkbox" id="more" />
           <div class="head">
             <h2>What attendees say</h2>
-            <label class="btn o" for="more"
-              ><span class="m">Show more</span
-              ><span class="l">Show less</span></label
-            >
+           
           </div>
 
           <div class="reviews">
             <div class="pic ev2" id="rev-pic">
-              <div>
+              <div class="rev-info">
                 <h3>FUN RUN PHILIPPINES</h3>
-                <p>SM MOA ARENA <br> MARCH 01, 2026 | 9 AM</p>
+                <p><i class="bi bi-geo-alt pe-2"></i>SM MOA ARENA <br><i class="bi bi-calendar"></i> MARCH 01, 2026 | 9 AM</p>
               </div>
+                <button><i class="bi bi-arrow-right-circle rev-pic-next fs-5"></i></button>
             </div>
 
-            <button class="next review-panel" id="rev-next"><i class="bi bi-arrow-right"></i></button>
 
             <div class="review-panel">
               <div class="review-top">
+
+                <!-- <label class="btn o" for="more">
+                  <span class="m">Show more</span>
+                  <span class="l">Show less</span>
+                   <i class="bi bi-arrow-right"></i>
+                </label> -->
+
                 <button id="rev-more"> Show more <i class="bi bi-arrow-right"></i>
                   <button>
                 </div>
@@ -363,9 +351,10 @@
                   <div class="stars">★★★★★</div>
                   <p>"Great route and a great crowd. Water stations were everywhere and check-in took two minutes."</p>
                   <div class="who">
-                    <div>
-                      <b>Janna Morgan</b><br />
-                      <small>03/05/2026</small>
+                    <h class="initial">J</h>  
+                    <div class="rev-detail">
+                      <b>Janna Morgan</b> <br>
+                      <small class="rev-date">03/05/2026</small>
                     </div>
                   </div>
                 </div>
@@ -373,56 +362,88 @@
                 <div>
                   <div class="stars">★★★★★</div>
                   <p>"Easy booking and a clear schedule. I knew exactly when to arrive and where to go."</p>
+
                   <div class="who">
-                    <div><b>Nand Alamillo</b><br /><small>03/07/2026</small></div>
+                    <h6 class="initial">N</h6>  
+                    <div class="rev-detail">
+                      <b>Nand Alamillo</b> <br>
+                      <small class="rev-date">03/07/2026</small>
+                    </div>
+                  </div>
+
+                  <div class="who">
+                    <div>
+                      <b>Nand Alamillo</b><br /><small>03/07/2026</small></div>
                   </div>
                 </div>
 
                 <div>
                   <div class="stars">★★★★★</div>
                   <p>"Best event I attended this year. Staff were friendly and the venue was well organised."</p>
+
                   <div class="who">
-                    <div><b>Marky Lim</b><br /><small>03/08/2026</small></div>
+                    <h6 class="initial">M</h6>  
+                    <div class="rev-detail">
+                      <b>Marky Lim</b> <br>
+                      <small class="rev-date">03/08/2026</small>
+                    </div>
                   </div>
+
                 </div>
 
 
               <div>
                   <div class="stars">★★★★★</div>
                   <p>"Tickets showed up instantly in my account. No printing, no queue."</p>
+                  
                   <div class="who">
-                    <div>
-                      <b>Ana Reyes</b>
-                      <br /><small>03/10/2026</small></div>
+                    <h6 class="initial">A</h6>  
+                    <div class="rev-detail">
+                      <b>Ana Reyes</b> <br>
+                      <small class="rev-date">03/10/2026</small>
+                    </div>
                   </div>
+                  
+                 
               </div>
 
                 <div>
                   <div class="stars">★★★</div>
                   <p>"Loved the variety. I found a conference and an expo on the same weekend."</p>
+
                   <div class="who">
-                    <div><b>Paolo Cruz</b><br />
-                      <small>03/12/2026</small>
+                    <h6 class="initial">P</h6>  
+                    <div class="rev-detail">
+                      <b>Paolo Cruz</b> <br>
+                      <small class="rev-date">03/12/2026</small>
                     </div>
                   </div>
+
                 </div>
                 
                 <div>
                   <div class="stars">★★★★</div>
                   <p>"Clean app, simple booking, and worked perfectly."</p>
+                  
                   <div class="who">
-                    <div>
-                      <b>Mika Santos</b><br />
-                      <small>03/14/2026</small></div>
+                    <h6 class="initial">M</h6>  
+                    <div class="rev-detail">
+                      <b>Mika Santos</b> <br>
+                      <small class="rev-date">03/14/2026</small>
+                    </div>
                   </div>
                 </div>
 
                 <div>
                   <div class="stars">★★★</div>
                   <p>"Loved the variety. I found a conference and an expo on the same weekend."</p>
+
+                  
                   <div class="who">
-                    <div><b>Paolo Cruz</b><br />
-                      <small>03/12/2026</small>
+                    <h6 class="initial">P</h6>  
+                    <div class="rev-detail">
+                      <b>Paolo Cruz</b> <br>
+                      <small class="rev-date">03/12/2026</small>
                     </div>
                   </div>
                 </div>
@@ -430,81 +451,19 @@
                 <div>
                   <div class="stars">★★★★</div>
                   <p>"Tickets showed up instantly in my account. No printing, no queue."</p>
+                  
                   <div class="who">
-                    <div>
-                      <b>Ana Reyes</b>
-                      <br /><small>03/10/2026</small></div>
+                    <h6 class="initial">A</h6>  
+                    <div class="rev-detail">
+                      <b>Ana Reyes</b> <br>
+                      <small class="rev-date">03/10/2026</small>
+                    </div>
                   </div>
               </div>  
 
               </div>
             </div>
-
-          
-
-            
           </div>
-
-
-
-
-          <!-- <div class="rev">
-            <div class="rv">
-              <div class="star">★★★★★</div>
-              <p style="margin-top: 6px; font-size: 14px">
-                Great route, great crowd. Water stations were everywhere and
-                check-in took two minutes.
-              </p>
-              <div class="who">
-                <div class="av">J</div>
-                <div><b>Janna Morgan</b><br /><small>03/05/2026</small></div>
-              </div>
-            </div>
-            <div class="rv">
-              <div class="star">★★★★★</div>
-              <p style="margin-top: 6px; font-size: 14px">
-                Easy booking and a clear schedule. I knew exactly when to arrive
-                and where to go.
-              </p>
-              <div class="who">
-                <div class="av">N</div>
-                <div><b>Nand Alamillo</b><br /><small>03/07/2026</small></div>
-              </div>
-            </div>
-            <div class="rv">
-              <div class="star">★★★★★</div>
-              <p style="margin-top: 6px; font-size: 14px">
-                Best event I attended this year. Staff were friendly and the
-                venue was well organised.
-              </p>
-              <div class="who">
-                <div class="av">M</div>
-                <div><b>Marky Lim</b><br /><small>03/08/2026</small></div>
-              </div>
-            </div>
-            <div class="rv x">
-              <div class="star">★★★★★</div>
-              <p style="margin-top: 6px; font-size: 14px">
-                Tickets showed up instantly in my account. No printing, no
-                queue.
-              </p>
-              <div class="who">
-                <div class="av">A</div>
-                <div><b>Ana Reyes</b><br /><small>03/10/2026</small></div>
-              </div>
-            </div>
-            <div class="rv x">
-              <div class="star">★★★★★</div>
-              <p style="margin-top: 6px; font-size: 14px">
-                Loved the variety. I found a conference and an expo on the same
-                weekend.
-              </p>
-              <div class="who">
-                <div class="av">P</div>
-                <div><b>Paolo Cruz</b><br /><small>03/12/2026</small></div>
-              </div>
-            </div>
-          </div> -->
 
         </section>
 
@@ -689,14 +648,12 @@
               </div>
             </button>
 
-            
-
           </div>
-          <div class="none">
-            No events match your search. Try another category or clear the
-            search.
+          <div class="none"> No events match your search. Try another category or clear the search.
           </div>
         </section>
+
+
       </div>
 
       <!-- ABOUT -->
@@ -705,33 +662,47 @@
           <h2>About Evently</h2>
           <p class="sub">Find it. Book it. Show up.</p>
           <div class="about">
-            <p>
-              Evently brings sports, conferences, concerts and expos into one
-              place. Browse what is coming up, pick your tickets and keep every
-              booking in your Attendance page.
+            <p> Evently brings sports, conferences, concerts and expos into one place. Browse what is coming up, pick your tickets and keep every booking in your Attendance page.
             </p>
-            <p style="margin-top: 12px">
-              Organisers get a clear way to reach attendees, and attendees get a
-              ticket they can show at the gate. No printing, no lost
-              confirmations.
+            <p style="margin-top: 12px"> Organisers get a clear way to reach attendees, and attendees get a ticket they can show at the gate. No printing, no lost confirmations.
             </p>
           </div>
           <div class="team">
             <div class="tm">
-              <div class="ph tm1"><span>FB</span></div>
+              <div class="ph tm1"></div>
               <p>Fernando Basibas</p>
+              <div class="socials">
+                <a href="#"><i class="bi bi-instagram"></i></a>
+                <a href="#"><i class="bi bi-linkedin"></i></a>
+                <a href="#"><i class="bi bi-github"></i></a>
+              </div>
             </div>
             <div class="tm">
-              <div class="ph tm2"><span>SA</span></div>
+              <div class="ph tm2"></div>
               <p>Stanly Amoyo</p>
+              <div class="socials">
+                <a href="#"><i class="bi bi-instagram"></i></a>
+                <a href="#"><i class="bi bi-linkedin"></i></a>
+                <a href="#"><i class="bi bi-github"></i></a>
+              </div>
             </div>
             <div class="tm">
-              <div class="ph tm3"><span>JE</span></div>
+              <div class="ph tm3"></div>
               <p>Justin Egana</p>
+              <div class="socials">
+                <a href="#"><i class="bi bi-instagram"></i></a>
+                <a href="#"><i class="bi bi-linkedin"></i></a>
+                <a href="#"><i class="bi bi-github"></i></a>
+              </div>
             </div>
             <div class="tm">
-              <div class="ph tm4"><span>MD</span></div>
+              <div class="ph tm4"></div>
               <p>Marky Denueva</p>
+              <div class="socials">
+                <a href="#"><i class="bi bi-instagram"></i></a>
+                <a href="#"><i class="bi bi-linkedin"></i></a>
+                <a href="#"><i class="bi bi-github"></i></a>
+              </div>
             </div>
           </div>
         </section>
@@ -775,620 +746,251 @@
           <p>Instagram</p>
           <p>LinkedIn</p>
         </div>
-        <form
-          class="msg"
-          action="mailto:hello@evently.ph"
-          method="post"
-          enctype="text/plain"
-        >
-          <textarea
-            name="message"
-            placeholder="Type your message…"
-            required
-          ></textarea
-          ><input
-            type="email"
-            name="email"
-            placeholder="Your email"
-            required
-          /><button class="btn">Send message</button>
+        <form class="msg" action="mailto:hello@evently.ph" method="post" enctype="text/plain" >
+          <textarea name="message" placeholder="Type your message…" required>
+          </textarea>
+          <input type="email" name="email" placeholder="Your email" required/>
+          <button class="btn">Send message</button>
         </form>
       </div>
       <p class="copy">© 2026 Evently. All rights reserved.</p>
     </footer>
 
+
     <!-- Booking pop-ups (one per event) -->
     <div popover id="m1" class="modal">
       <div class="img ev1"></div>
-      <h3>A Theatre Tour</h3>
-      <p class="sub" style="margin: 0">Rex Orange County</p>
-      <div class="row">
-        <svg viewBox="0 0 24 24">
-          <rect x="3" y="4" width="18" height="18" rx="2" />
-          <path d="M16 2v4M8 2v4M3 10h18" /></svg
-        >December 12, 2026 | 5:00 PM – 10:00 PM
+      <h3 class="pop-up-title">A Theatre Tour</h3>
+      <p class="sub" style="margin: 0">Rex Orange County Tour</p>
+      <div class="art"><i class="bi bi-calendar pe-2"></i>December 12, 2026 | 5:00 PM</div>
+      <div class="art"><i class="bi bi-geo-alt pe-2"></i>SM MOA Arena, Pasay
       </div>
-      <div class="row">
-        <svg viewBox="0 0 24 24">
-          <path d="M12 22s8-7 8-13a8 8 0 10-16 0c0 6 8 13 8 13z" />
-          <circle cx="12" cy="9" r="3" /></svg
-        >SM MOA Arena, Pasay
-      </div>
-      <div class="row">
-        <svg viewBox="0 0 24 24">
-          <path d="M3 9a3 3 0 000 6v3h18v-3a3 3 0 010-6V6H3z" /></svg
-        >1,934 tickets left
-      </div>
+      
       <form class="book" data-id="1">
-        <label>Full name<input name="who" required autocomplete="name" /></label
-        ><label
-          >Email<input name="email" type="email" required autocomplete="email"
-        /></label>
-        <div class="qty">
-          <span>Quantity</span>
-          <div class="qgrp">
-            <div class="pills">
-              <input
-                class="sr"
-                type="radio"
-                name="qty"
-                id="q1-1"
-                value="1"
-                checked
-              /><label for="q1-1">1</label
-              ><input
-                class="sr"
-                type="radio"
-                name="qty"
-                id="q1-2"
-                value="2"
-              /><label for="q1-2">2</label
-              ><input
-                class="sr"
-                type="radio"
-                name="qty"
-                id="q1-3"
-                value="3"
-              /><label for="q1-3">3</label
-              ><input
-                class="sr"
-                type="radio"
-                name="qty"
-                id="q1-4"
-                value="4"
-              /><label for="q1-4">4</label
-              ><input
-                class="sr"
-                type="radio"
-                name="qty"
-                id="q1-5"
-                value="5"
-              /><label for="q1-5">5</label>
-            </div>
-            <span class="tot"
-              ><b class="t1">₱2,500</b><b class="t2">₱5,000</b
-              ><b class="t3">₱7,500</b><b class="t4">₱10,000</b
-              ><b class="t5">₱12,500</b></span
-            >
-          </div>
+        
+        <label>Full name<input name="who" required autocomplete="name" placeholder="Juan Dela Cruz" /></label>
+        <label>Email<input name="email" type="email" required autocomplete="email" placeholder="juandelacruz@gmail.com" /></label>
+        <label>Phone<input name="phone" type="tel" required autocomplete="tel" placeholder="0912-3456-789"/></label>
+        <div class="qty"><span>Quantity</span>
+        <div class="stepper">
+          <button data-qty="-1">-</button>
+          <span>1</span>
+          <button data-qty="1">+</button>
         </div>
-        <button class="btn g" style="padding: 11px">Confirm booking</button
-        ><button
-          type="button"
-          class="btn o"
-          popovertarget="m1"
-          popovertargetaction="hide"
-        >
-          Close
-        </button>
+      </div>
+
+      <div class="pay"> 
+        <h6>Total</h6>
+        <span class="total">₱2,500</span>
+      </div>
+
+      <div class="confirm">
+        <button type="button" class="btn o" popovertarget="m1" popovertargetaction="hide"> Close </button>
+          <button class="btn g">Confirm booking</button>
+      </div>
+
       </form>
     </div>
+
+
     <div popover id="m2" class="modal">
       <div class="img ev2"></div>
-      <h3>Fun Run Philippines</h3>
+      <h3 class="pop-up-title">Fun Run Philippines</h3>
       <p class="sub" style="margin: 0">Evently Sports</p>
-      <div class="row">
-        <svg viewBox="0 0 24 24">
-          <rect x="3" y="4" width="18" height="18" rx="2" />
-          <path d="M16 2v4M8 2v4M3 10h18" /></svg
-        >January 18, 2027 | 5:00 AM – 10:00 AM
-      </div>
-      <div class="row">
-        <svg viewBox="0 0 24 24">
-          <path d="M12 22s8-7 8-13a8 8 0 10-16 0c0 6 8 13 8 13z" />
-          <circle cx="12" cy="9" r="3" /></svg
-        >SM MOA Arena, Pasay
-      </div>
-      <div class="row">
-        <svg viewBox="0 0 24 24">
-          <path d="M3 9a3 3 0 000 6v3h18v-3a3 3 0 010-6V6H3z" /></svg
-        >820 tickets left
-      </div>
+
+      <div class="art"><i class="bi bi-calendar pe-2"></i>January 18, 2027 | 5:00 AM – 10:00 AM</div>
+      <div class="art"><i class="bi bi-geo-alt pe-2"></i>SM MOA Arena, Pasay</div>
+
       <form class="book" data-id="2">
-        <label>Full name<input name="who" required autocomplete="name" /></label
-        ><label
-          >Email<input name="email" type="email" required autocomplete="email"
-        /></label>
-        <div class="qty">
-          <span>Quantity</span>
-          <div class="qgrp">
-            <div class="pills">
-              <input
-                class="sr"
-                type="radio"
-                name="qty"
-                id="q2-1"
-                value="1"
-                checked
-              /><label for="q2-1">1</label
-              ><input
-                class="sr"
-                type="radio"
-                name="qty"
-                id="q2-2"
-                value="2"
-              /><label for="q2-2">2</label
-              ><input
-                class="sr"
-                type="radio"
-                name="qty"
-                id="q2-3"
-                value="3"
-              /><label for="q2-3">3</label
-              ><input
-                class="sr"
-                type="radio"
-                name="qty"
-                id="q2-4"
-                value="4"
-              /><label for="q2-4">4</label
-              ><input
-                class="sr"
-                type="radio"
-                name="qty"
-                id="q2-5"
-                value="5"
-              /><label for="q2-5">5</label>
-            </div>
-            <span class="tot"
-              ><b class="t1">₱600</b><b class="t2">₱1,200</b
-              ><b class="t3">₱1,800</b><b class="t4">₱2,400</b
-              ><b class="t5">₱3,000</b></span
-            >
-          </div>
+
+        <label>Full name<input name="who" required autocomplete="name" placeholder="Juan Dela Cruz" /></label>
+        <label>Email<input name="email" type="email" required autocomplete="email" placeholder="juandelacruz@gmail.com" /></label>
+        <label>Phone<input name="phone" type="tel" required autocomplete="tel" placeholder="0912-3456-789"/></label>
+        <div class="qty"><span>Quantity</span>
+        <div class="stepper">
+          <button data-qty="-1">-</button>
+          <span>1</span>
+          <button data-qty="1">+</button>
         </div>
-        <button class="btn g" style="padding: 11px">Confirm booking</button
-        ><button
-          type="button"
-          class="btn o"
-          popovertarget="m2"
-          popovertargetaction="hide"
-        >
-          Close
-        </button>
+      </div>
+
+      <div class="pay"> 
+        <h6>Total</h6>
+        <span class="total">₱2,500</span>
+      </div>
+
+      <div class="confirm">
+        <button type="button" class="btn o" popovertarget="m2" popovertargetaction="hide"> Close </button>
+          <button class="btn g">Confirm booking</button>
+      </div>
       </form>
     </div>
+
+
     <div popover id="m3" class="modal">
       <div class="img ev3"></div>
-      <h3>Manila Opens Tennis</h3>
+      <h3 class="pop-up-title">Manila Opens Tennis</h3>
       <p class="sub" style="margin: 0">Philippine Tennis Assn.</p>
-      <div class="row">
-        <svg viewBox="0 0 24 24">
-          <rect x="3" y="4" width="18" height="18" rx="2" />
-          <path d="M16 2v4M8 2v4M3 10h18" /></svg
-        >January 24, 2027 | 8:00 AM – 6:00 PM
+      <div class="art"><i class="bi bi-calendar pe-2"></i>January 24, 2027 | 8:00 AM – 6:00 PM </div>
+      <div class="art"><i class="bi bi-geo-alt pe-2"></i>Rizal Memorial, Manila
       </div>
-      <div class="row">
-        <svg viewBox="0 0 24 24">
-          <path d="M12 22s8-7 8-13a8 8 0 10-16 0c0 6 8 13 8 13z" />
-          <circle cx="12" cy="9" r="3" /></svg
-        >Rizal Memorial, Manila
-      </div>
-      <div class="row">
-        <svg viewBox="0 0 24 24">
-          <path d="M3 9a3 3 0 000 6v3h18v-3a3 3 0 010-6V6H3z" /></svg
-        >640 tickets left
-      </div>
+      
       <form class="book" data-id="3">
-        <label>Full name<input name="who" required autocomplete="name" /></label
-        ><label
-          >Email<input name="email" type="email" required autocomplete="email"
-        /></label>
-        <div class="qty">
-          <span>Quantity</span>
-          <div class="qgrp">
-            <div class="pills">
-              <input
-                class="sr"
-                type="radio"
-                name="qty"
-                id="q3-1"
-                value="1"
-                checked
-              /><label for="q3-1">1</label
-              ><input
-                class="sr"
-                type="radio"
-                name="qty"
-                id="q3-2"
-                value="2"
-              /><label for="q3-2">2</label
-              ><input
-                class="sr"
-                type="radio"
-                name="qty"
-                id="q3-3"
-                value="3"
-              /><label for="q3-3">3</label
-              ><input
-                class="sr"
-                type="radio"
-                name="qty"
-                id="q3-4"
-                value="4"
-              /><label for="q3-4">4</label
-              ><input
-                class="sr"
-                type="radio"
-                name="qty"
-                id="q3-5"
-                value="5"
-              /><label for="q3-5">5</label>
-            </div>
-            <span class="tot"
-              ><b class="t1">₱900</b><b class="t2">₱1,800</b
-              ><b class="t3">₱2,700</b><b class="t4">₱3,600</b
-              ><b class="t5">₱4,500</b></span
-            >
-          </div>
+        <label>Full name<input name="who" required autocomplete="name" placeholder="Juan Dela Cruz" /></label>
+        <label>Email<input name="email" type="email" required autocomplete="email" placeholder="juandelacruz@gmail.com" /></label>
+        <label>Phone<input name="phone" type="tel" required autocomplete="tel" placeholder="0912-3456-789"/></label>
+        <div class="qty"><span>Quantity</span>
+        <div class="stepper">
+          <button data-qty="-1">-</button>
+          <span>1</span>
+          <button data-qty="1">+</button>
         </div>
-        <button class="btn g" style="padding: 11px">Confirm booking</button
-        ><button
-          type="button"
-          class="btn o"
-          popovertarget="m3"
-          popovertargetaction="hide"
-        >
-          Close
-        </button>
+      </div>
+
+      <div class="pay"> 
+        <h6>Total</h6>
+        <span class="total">₱600</span>
+      </div>
+
+      <div class="confirm">
+        <button type="button" class="btn o" popovertarget="m3" popovertargetaction="hide"> Close </button>
+          <button class="btn g">Confirm booking</button>
+      </div>
+
       </form>
     </div>
     <div popover id="m4" class="modal">
       <div class="img ev4"></div>
-      <h3>Local Expo</h3>
+
+      <h3 class="pop-up-title">Local Expo</h3>
       <p class="sub" style="margin: 0">Manila Expo Council</p>
-      <div class="row">
-        <svg viewBox="0 0 24 24">
-          <rect x="3" y="4" width="18" height="18" rx="2" />
-          <path d="M16 2v4M8 2v4M3 10h18" /></svg
-        >January 31, 2027 | 10:00 AM – 7:00 PM
+      <div class="art"><i class="bi bi-calendar pe-2"></i> January 31, 2027 | 10:00 AM – 7:00 PM</div>
+      <div class="art"><i class="bi bi-geo-alt pe-2"></i>National Museum, Manila
       </div>
-      <div class="row">
-        <svg viewBox="0 0 24 24">
-          <path d="M12 22s8-7 8-13a8 8 0 10-16 0c0 6 8 13 8 13z" />
-          <circle cx="12" cy="9" r="3" /></svg
-        >National Museum, Manila
-      </div>
-      <div class="row">
-        <svg viewBox="0 0 24 24">
-          <path d="M3 9a3 3 0 000 6v3h18v-3a3 3 0 010-6V6H3z" /></svg
-        >2,400 tickets left
-      </div>
+
       <form class="book" data-id="4">
-        <label>Full name<input name="who" required autocomplete="name" /></label
-        ><label
-          >Email<input name="email" type="email" required autocomplete="email"
-        /></label>
-        <div class="qty">
-          <span>Quantity</span>
-          <div class="qgrp">
-            <div class="pills">
-              <input
-                class="sr"
-                type="radio"
-                name="qty"
-                id="q4-1"
-                value="1"
-                checked
-              /><label for="q4-1">1</label
-              ><input
-                class="sr"
-                type="radio"
-                name="qty"
-                id="q4-2"
-                value="2"
-              /><label for="q4-2">2</label
-              ><input
-                class="sr"
-                type="radio"
-                name="qty"
-                id="q4-3"
-                value="3"
-              /><label for="q4-3">3</label
-              ><input
-                class="sr"
-                type="radio"
-                name="qty"
-                id="q4-4"
-                value="4"
-              /><label for="q4-4">4</label
-              ><input
-                class="sr"
-                type="radio"
-                name="qty"
-                id="q4-5"
-                value="5"
-              /><label for="q4-5">5</label>
-            </div>
-            <span class="tot"
-              ><b class="t1">₱150</b><b class="t2">₱300</b><b class="t3">₱450</b
-              ><b class="t4">₱600</b><b class="t5">₱750</b></span
-            >
-          </div>
+        
+        <label>Full name<input name="who" required autocomplete="name" placeholder="Juan Dela Cruz" /></label>
+        <label>Email<input name="email" type="email" required autocomplete="email" placeholder="juandelacruz@gmail.com" /></label>
+        <label>Phone<input name="phone" type="tel" required autocomplete="tel" placeholder="0912-3456-789"/></label>
+        <div class="qty"><span>Quantity</span>
+        <div class="stepper">
+          <button data-qty="-1">-</button>
+          <span>1</span>
+          <button data-qty="1">+</button>
         </div>
-        <button class="btn g" style="padding: 11px">Confirm booking</button
-        ><button
-          type="button"
-          class="btn o"
-          popovertarget="m4"
-          popovertargetaction="hide"
-        >
-          Close
-        </button>
+      </div>
+
+      <div class="pay"> 
+        <h6>Total</h6>
+        <span class="total">₱150</span>
+      </div>
+
+      <div class="confirm">
+        <button type="button" class="btn o" popovertarget="m4" popovertargetaction="hide"> Close </button>
+          <button class="btn g">Confirm booking</button>
+      </div>
+
       </form>
     </div>
     <div popover id="m5" class="modal">
       <div class="img ev5"></div>
-      <h3>Computer Education</h3>
+      <h3 class="pop-up-title">Computer Education</h3>
       <p class="sub" style="margin: 0">PH Tech Educators</p>
-      <div class="row">
-        <svg viewBox="0 0 24 24">
-          <rect x="3" y="4" width="18" height="18" rx="2" />
-          <path d="M16 2v4M8 2v4M3 10h18" /></svg
-        >February 5, 2027 | 9:00 AM – 5:00 PM
-      </div>
-      <div class="row">
-        <svg viewBox="0 0 24 24">
-          <path d="M12 22s8-7 8-13a8 8 0 10-16 0c0 6 8 13 8 13z" />
-          <circle cx="12" cy="9" r="3" /></svg
-        >SMX Convention Center, Pasay
-      </div>
-      <div class="row">
-        <svg viewBox="0 0 24 24">
-          <path d="M3 9a3 3 0 000 6v3h18v-3a3 3 0 010-6V6H3z" /></svg
-        >300 tickets left
+      <div class="art"><i class="bi bi-calendar pe-2"></i>February 5, 2027 | 9:00 AM – 5:00 PM</div>
+      <div class="art"><i class="bi bi-geo-alt pe-2"></i>SMX Convention Center, Pasay
       </div>
       <form class="book" data-id="5">
-        <label>Full name<input name="who" required autocomplete="name" /></label
-        ><label
-          >Email<input name="email" type="email" required autocomplete="email"
-        /></label>
-        <div class="qty">
-          <span>Quantity</span>
-          <div class="qgrp">
-            <div class="pills">
-              <input
-                class="sr"
-                type="radio"
-                name="qty"
-                id="q5-1"
-                value="1"
-                checked
-              /><label for="q5-1">1</label
-              ><input
-                class="sr"
-                type="radio"
-                name="qty"
-                id="q5-2"
-                value="2"
-              /><label for="q5-2">2</label
-              ><input
-                class="sr"
-                type="radio"
-                name="qty"
-                id="q5-3"
-                value="3"
-              /><label for="q5-3">3</label
-              ><input
-                class="sr"
-                type="radio"
-                name="qty"
-                id="q5-4"
-                value="4"
-              /><label for="q5-4">4</label
-              ><input
-                class="sr"
-                type="radio"
-                name="qty"
-                id="q5-5"
-                value="5"
-              /><label for="q5-5">5</label>
-            </div>
-            <span class="tot"
-              ><b class="t1">₱1,200</b><b class="t2">₱2,400</b
-              ><b class="t3">₱3,600</b><b class="t4">₱4,800</b
-              ><b class="t5">₱6,000</b></span
-            >
-          </div>
+        
+        <label>Full name<input name="who" required autocomplete="name" placeholder="Juan Dela Cruz" /></label>
+        <label>Email<input name="email" type="email" required autocomplete="email" placeholder="juandelacruz@gmail.com" /></label>
+        <label>Phone<input name="phone" type="tel" required autocomplete="tel" placeholder="0912-3456-789"/></label>
+        <div class="qty"><span>Quantity</span>
+        <div class="stepper">
+          <button data-qty="-1">-</button>
+          <span>1</span>
+          <button data-qty="1">+</button>
         </div>
-        <button class="btn g" style="padding: 11px">Confirm booking</button
-        ><button
-          type="button"
-          class="btn o"
-          popovertarget="m5"
-          popovertargetaction="hide"
-        >
-          Close
-        </button>
+      </div>
+
+      <div class="pay"> 
+        <h6>Total</h6>
+        <span class="total">₱2,500</span>
+      </div>
+
+      <div class="confirm">
+        <button type="button" class="btn o" popovertarget="m5" popovertargetaction="hide"> Close </button>
+          <button class="btn g">Confirm booking</button>
+      </div>
+
       </form>
     </div>
     <div popover id="m6" class="modal">
       <div class="img ev6"></div>
-      <h3>Soul Tour: Wings</h3>
+      <h3 class="pop-up-title">Soul Tour: Wings</h3>
       <p class="sub" style="margin: 0">Wings Live</p>
-      <div class="row">
-        <svg viewBox="0 0 24 24">
-          <rect x="3" y="4" width="18" height="18" rx="2" />
-          <path d="M16 2v4M8 2v4M3 10h18" /></svg
-        >February 14, 2027 | 6:00 PM – 11:00 PM
+      <div class="art"><i class="bi bi-calendar pe-2"></i>February 14, 2027 | 6:00 PM – 11:00 PM</div>
+      <div class="art"><i class="bi bi-geo-alt pe-2"></i>SMDC Ground, Pasay
       </div>
-      <div class="row">
-        <svg viewBox="0 0 24 24">
-          <path d="M12 22s8-7 8-13a8 8 0 10-16 0c0 6 8 13 8 13z" />
-          <circle cx="12" cy="9" r="3" /></svg
-        >SMDC Ground, Pasay
-      </div>
-      <div class="row">
-        <svg viewBox="0 0 24 24">
-          <path d="M3 9a3 3 0 000 6v3h18v-3a3 3 0 010-6V6H3z" /></svg
-        >1,100 tickets left
-      </div>
+
       <form class="book" data-id="6">
-        <label>Full name<input name="who" required autocomplete="name" /></label
-        ><label
-          >Email<input name="email" type="email" required autocomplete="email"
-        /></label>
-        <div class="qty">
-          <span>Quantity</span>
-          <div class="qgrp">
-            <div class="pills">
-              <input
-                class="sr"
-                type="radio"
-                name="qty"
-                id="q6-1"
-                value="1"
-                checked
-              /><label for="q6-1">1</label
-              ><input
-                class="sr"
-                type="radio"
-                name="qty"
-                id="q6-2"
-                value="2"
-              /><label for="q6-2">2</label
-              ><input
-                class="sr"
-                type="radio"
-                name="qty"
-                id="q6-3"
-                value="3"
-              /><label for="q6-3">3</label
-              ><input
-                class="sr"
-                type="radio"
-                name="qty"
-                id="q6-4"
-                value="4"
-              /><label for="q6-4">4</label
-              ><input
-                class="sr"
-                type="radio"
-                name="qty"
-                id="q6-5"
-                value="5"
-              /><label for="q6-5">5</label>
-            </div>
-            <span class="tot"
-              ><b class="t1">₱3,200</b><b class="t2">₱6,400</b
-              ><b class="t3">₱9,600</b><b class="t4">₱12,800</b
-              ><b class="t5">₱16,000</b></span
-            >
-          </div>
+        
+        <label>Full name<input name="who" required autocomplete="name" placeholder="Juan Dela Cruz" /></label>
+        <label>Email<input name="email" type="email" required autocomplete="email" placeholder="juandelacruz@gmail.com" /></label>
+        <label>Phone<input name="phone" type="tel" required autocomplete="tel" placeholder="0912-3456-789"/></label>
+        <div class="qty"><span>Quantity</span>
+        <div class="stepper">
+          <button data-qty="-1">-</button>
+          <span>1</span>
+          <button data-qty="1">+</button>
         </div>
-        <button class="btn g" style="padding: 11px">Confirm booking</button
-        ><button
-          type="button"
-          class="btn o"
-          popovertarget="m6"
-          popovertargetaction="hide"
-        >
-          Close
-        </button>
+      </div>
+
+      <div class="pay"> 
+        <h6>Total</h6>
+        <span class="total">₱3,200</span>
+      </div>
+
+      <div class="confirm">
+        <button type="button" class="btn o" popovertarget="m6" popovertargetaction="hide"> Close </button>
+          <button class="btn g">Confirm booking</button>
+      </div>
+
       </form>
     </div>
+
+
     <div popover id="m7" class="modal">
       <div class="img ev7"></div>
-      <h3>U-Games 2026</h3>
+      <h3 class="pop-up-title">U-Games 2026</h3>
       <p class="sub" style="margin: 0">University Sports League</p>
-      <div class="row">
-        <svg viewBox="0 0 24 24">
-          <rect x="3" y="4" width="18" height="18" rx="2" />
-          <path d="M16 2v4M8 2v4M3 10h18" /></svg
-        >February 20, 2027 | 8:00 AM – 5:00 PM
+      <div class="art"><i class="bi bi-calendar pe-2"></i> February 20, 2027 | 8:00 AM – 5:00 PM</div>
+      <div class="art"><i class="bi bi-geo-alt pe-2"></i>MCC Stadium, Pampanga
       </div>
-      <div class="row">
-        <svg viewBox="0 0 24 24">
-          <path d="M12 22s8-7 8-13a8 8 0 10-16 0c0 6 8 13 8 13z" />
-          <circle cx="12" cy="9" r="3" /></svg
-        >MCC Stadium, Pampanga
-      </div>
-      <div class="row">
-        <svg viewBox="0 0 24 24">
-          <path d="M3 9a3 3 0 000 6v3h18v-3a3 3 0 010-6V6H3z" /></svg
-        >3,000 tickets left
-      </div>
+      
       <form class="book" data-id="7">
-        <label>Full name<input name="who" required autocomplete="name" /></label
-        ><label
-          >Email<input name="email" type="email" required autocomplete="email"
-        /></label>
-        <div class="qty">
-          <span>Quantity</span>
-          <div class="qgrp">
-            <div class="pills">
-              <input
-                class="sr"
-                type="radio"
-                name="qty"
-                id="q7-1"
-                value="1"
-                checked
-              /><label for="q7-1">1</label
-              ><input
-                class="sr"
-                type="radio"
-                name="qty"
-                id="q7-2"
-                value="2"
-              /><label for="q7-2">2</label
-              ><input
-                class="sr"
-                type="radio"
-                name="qty"
-                id="q7-3"
-                value="3"
-              /><label for="q7-3">3</label
-              ><input
-                class="sr"
-                type="radio"
-                name="qty"
-                id="q7-4"
-                value="4"
-              /><label for="q7-4">4</label
-              ><input
-                class="sr"
-                type="radio"
-                name="qty"
-                id="q7-5"
-                value="5"
-              /><label for="q7-5">5</label>
-            </div>
-            <span class="tot"
-              ><b class="t1">₱250</b><b class="t2">₱500</b><b class="t3">₱750</b
-              ><b class="t4">₱1,000</b><b class="t5">₱1,250</b></span
-            >
-          </div>
+        
+        <label>Full name<input name="who" required autocomplete="name" placeholder="Juan Dela Cruz" /></label>
+        <label>Email<input name="email" type="email" required autocomplete="email" placeholder="juandelacruz@gmail.com" /></label>
+        <label>Phone<input name="phone" type="tel" required autocomplete="tel" placeholder="0912-3456-789"/></label>
+        <div class="qty"><span>Quantity</span>
+        <div class="stepper">
+          <button data-qty="-1">-</button>
+          <span>1</span>
+          <button data-qty="1">+</button>
         </div>
-        <button class="btn g" style="padding: 11px">Confirm booking</button
-        ><button
-          type="button"
-          class="btn o"
-          popovertarget="m7"
-          popovertargetaction="hide"
-        >
-          Close
-        </button>
+      </div>
+
+      <div class="pay"> 
+        <h6>Total</h6>
+        <span class="total">₱150</span>
+      </div>
+
+      <div class="confirm">
+        <button type="button" class="btn o" popovertarget="m7" popovertargetaction="hide"> Close </button>
+          <button class="btn g">Confirm booking</button>
+      </div>
+
       </form>
     </div>
     <div popover id="m8" class="modal">
@@ -1396,254 +998,178 @@
       <h3>Pokémon Event</h3>
       <p class="sub" style="margin: 0">Poké Manila</p>
       <div class="row">
-        <svg viewBox="0 0 24 24">
-          <rect x="3" y="4" width="18" height="18" rx="2" />
-          <path d="M16 2v4M8 2v4M3 10h18" /></svg
-        >February 27, 2027 | 10:00 AM – 8:00 PM
+        February 27, 2027 | 10:00 AM – 8:00 PM
       </div>
       <div class="row">
-        <svg viewBox="0 0 24 24">
-          <path d="M12 22s8-7 8-13a8 8 0 10-16 0c0 6 8 13 8 13z" />
-          <circle cx="12" cy="9" r="3" /></svg
-        >IEC Convention Center, Bañz
+        IEC Convention Center, Bañz
       </div>
-      <div class="row">
-        <svg viewBox="0 0 24 24">
-          <path d="M3 9a3 3 0 000 6v3h18v-3a3 3 0 010-6V6H3z" /></svg
-        >900 tickets left
+      <div class="row"> 900 tickets left
       </div>
       <form class="book" data-id="8">
-        <label>Full name<input name="who" required autocomplete="name" /></label
-        ><label
-          >Email<input name="email" type="email" required autocomplete="email"
-        /></label>
-        <div class="qty">
-          <span>Quantity</span>
-          <div class="qgrp">
-            <div class="pills">
-              <input
-                class="sr"
-                type="radio"
-                name="qty"
-                id="q8-1"
-                value="1"
-                checked
-              /><label for="q8-1">1</label
-              ><input
-                class="sr"
-                type="radio"
-                name="qty"
-                id="q8-2"
-                value="2"
-              /><label for="q8-2">2</label
-              ><input
-                class="sr"
-                type="radio"
-                name="qty"
-                id="q8-3"
-                value="3"
-              /><label for="q8-3">3</label
-              ><input
-                class="sr"
-                type="radio"
-                name="qty"
-                id="q8-4"
-                value="4"
-              /><label for="q8-4">4</label
-              ><input
-                class="sr"
-                type="radio"
-                name="qty"
-                id="q8-5"
-                value="5"
-              /><label for="q8-5">5</label>
-            </div>
-            <span class="tot"
-              ><b class="t1">₱450</b><b class="t2">₱900</b
-              ><b class="t3">₱1,350</b><b class="t4">₱1,800</b
-              ><b class="t5">₱2,250</b></span
-            >
-          </div>
+        
+        <label>Full name<input name="who" required autocomplete="name" placeholder="Juan Dela Cruz" /></label>
+        <label>Email<input name="email" type="email" required autocomplete="email" placeholder="juandelacruz@gmail.com" /></label>
+        <label>Phone<input name="phone" type="tel" required autocomplete="tel" placeholder="0912-3456-789"/></label>
+        <div class="qty"><span>Quantity</span>
+        <div class="stepper">
+          <button data-qty="-1">-</button>
+          <span>1</span>
+          <button data-qty="1">+</button>
         </div>
-        <button class="btn g" style="padding: 11px">Confirm booking</button
-        ><button
-          type="button"
-          class="btn o"
-          popovertarget="m8"
-          popovertargetaction="hide"
-        >
-          Close
-        </button>
+      </div>
+
+      <div class="pay"> 
+        <h6>Total</h6>
+        <span class="total">₱2,500</span>
+      </div>
+
+      <div class="confirm">
+        <button type="button" class="btn o" popovertarget="m8" popovertargetaction="hide"> Close </button>
+          <button class="btn g">Confirm booking</button>
+      </div>
+
       </form>
     </div>
+
+
     <div popover id="m9" class="modal">
       <div class="img ev9"></div>
-      <h3>Joint-Venture AI</h3>
+      <h3 class="pop-up-title">Joint-Venture AI</h3>
       <p class="sub" style="margin: 0">Venture Labs PH</p>
-      <div class="row">
-        <svg viewBox="0 0 24 24">
-          <rect x="3" y="4" width="18" height="18" rx="2" />
-          <path d="M16 2v4M8 2v4M3 10h18" /></svg
-        >March 6, 2027 | 9:00 AM – 4:00 PM
+      <div class="art"><i class="bi bi-calendar pe-2"></i>March 6, 2027 | 9:00 AM – 4:00 PM</div>
+      <div class="art"><i class="bi bi-geo-alt pe-2"></i>SM MOA Arena, Pasay
       </div>
-      <div class="row">
-        <svg viewBox="0 0 24 24">
-          <path d="M12 22s8-7 8-13a8 8 0 10-16 0c0 6 8 13 8 13z" />
-          <circle cx="12" cy="9" r="3" /></svg
-        >Conference Center, Taguig
-      </div>
-      <div class="row">
-        <svg viewBox="0 0 24 24">
-          <path d="M3 9a3 3 0 000 6v3h18v-3a3 3 0 010-6V6H3z" /></svg
-        >250 tickets left
-      </div>
+      <div class="art"><i class="bi bi-geo-alt pe-2"></i>Conference Center, Taguig
+      
       <form class="book" data-id="9">
-        <label>Full name<input name="who" required autocomplete="name" /></label
-        ><label
-          >Email<input name="email" type="email" required autocomplete="email"
-        /></label>
-        <div class="qty">
-          <span>Quantity</span>
-          <div class="qgrp">
-            <div class="pills">
-              <input
-                class="sr"
-                type="radio"
-                name="qty"
-                id="q9-1"
-                value="1"
-                checked
-              /><label for="q9-1">1</label
-              ><input
-                class="sr"
-                type="radio"
-                name="qty"
-                id="q9-2"
-                value="2"
-              /><label for="q9-2">2</label
-              ><input
-                class="sr"
-                type="radio"
-                name="qty"
-                id="q9-3"
-                value="3"
-              /><label for="q9-3">3</label
-              ><input
-                class="sr"
-                type="radio"
-                name="qty"
-                id="q9-4"
-                value="4"
-              /><label for="q9-4">4</label
-              ><input
-                class="sr"
-                type="radio"
-                name="qty"
-                id="q9-5"
-                value="5"
-              /><label for="q9-5">5</label>
-            </div>
-            <span class="tot"
-              ><b class="t1">₱1,800</b><b class="t2">₱3,600</b
-              ><b class="t3">₱5,400</b><b class="t4">₱7,200</b
-              ><b class="t5">₱9,000</b></span
-            >
-          </div>
+        
+        <label>Full name<input name="who" required autocomplete="name" placeholder="Juan Dela Cruz" /></label>
+        <label>Email<input name="email" type="email" required autocomplete="email" placeholder="juandelacruz@gmail.com" /></label>
+        <label>Phone<input name="phone" type="tel" required autocomplete="tel" placeholder="0912-3456-789"/></label>
+        <div class="qty"><span>Quantity</span>
+        <div class="stepper">
+          <button data-qty="-1">-</button>
+          <span>1</span>
+          <button data-qty="1">+</button>
         </div>
-        <button class="btn g" style="padding: 11px">Confirm booking</button
-        ><button
-          type="button"
-          class="btn o"
-          popovertarget="m9"
-          popovertargetaction="hide"
-        >
-          Close
-        </button>
+      </div>
+
+      <div class="pay"> 
+        <h6>Total</h6>
+        <span class="total">₱2,500</span>
+      </div>
+
+      <div class="confirm">
+        <button type="button" class="btn o" popovertarget="m9" popovertargetaction="hide"> Close </button>
+          <button class="btn g">Confirm booking</button>
+      </div>
+
       </form>
     </div>
+
+    
     <div popover id="m10" class="modal">
       <div class="img ev10"></div>
-      <h3>Persona: Three Ent-t</h3>
-      <p class="sub" style="margin: 0">Persona Live</p>
-      <div class="row">
-        <svg viewBox="0 0 24 24">
-          <rect x="3" y="4" width="18" height="18" rx="2" />
-          <path d="M16 2v4M8 2v4M3 10h18" /></svg
-        >March 13, 2027 | 7:00 PM – 11:00 PM
+
+      <h3 class="pop-up-title">Essence: Spirit</h3>
+      <p class="sub" style="margin: 0">Day 2</p>
+      <div class="art"><i class="bi bi-calendar pe-2"></i> March 13, 2027 | 7:00 PM – 11:00 PM</div>
+      <div class="art"><i class="bi bi-geo-alt pe-2"></i> SM MOA Arena, Pasay
       </div>
-      <div class="row">
-        <svg viewBox="0 0 24 24">
-          <path d="M12 22s8-7 8-13a8 8 0 10-16 0c0 6 8 13 8 13z" />
-          <circle cx="12" cy="9" r="3" /></svg
-        >SM MOA Arena, Pasay
-      </div>
-      <div class="row">
-        <svg viewBox="0 0 24 24">
-          <path d="M3 9a3 3 0 000 6v3h18v-3a3 3 0 010-6V6H3z" /></svg
-        >1,500 tickets left
-      </div>
+
       <form class="book" data-id="10">
-        <label>Full name<input name="who" required autocomplete="name" /></label
-        ><label
-          >Email<input name="email" type="email" required autocomplete="email"
-        /></label>
-        <div class="qty">
-          <span>Quantity</span>
-          <div class="qgrp">
-            <div class="pills">
-              <input
-                class="sr"
-                type="radio"
-                name="qty"
-                id="q10-1"
-                value="1"
-                checked
-              /><label for="q10-1">1</label
-              ><input
-                class="sr"
-                type="radio"
-                name="qty"
-                id="q10-2"
-                value="2"
-              /><label for="q10-2">2</label
-              ><input
-                class="sr"
-                type="radio"
-                name="qty"
-                id="q10-3"
-                value="3"
-              /><label for="q10-3">3</label
-              ><input
-                class="sr"
-                type="radio"
-                name="qty"
-                id="q10-4"
-                value="4"
-              /><label for="q10-4">4</label
-              ><input
-                class="sr"
-                type="radio"
-                name="qty"
-                id="q10-5"
-                value="5"
-              /><label for="q10-5">5</label>
-            </div>
-            <span class="tot"
-              ><b class="t1">₱2,800</b><b class="t2">₱5,600</b
-              ><b class="t3">₱8,400</b><b class="t4">₱11,200</b
-              ><b class="t5">₱14,000</b></span
-            >
-          </div>
+        
+        <label>Full name<input name="who" required autocomplete="name" placeholder="Juan Dela Cruz" /></label>
+        <label>Email<input name="email" type="email" required autocomplete="email" placeholder="juandelacruz@gmail.com" /></label>
+        <label>Phone<input name="phone" type="tel" required autocomplete="tel" placeholder="0912-3456-789"/></label>
+        <div class="qty"><span>Quantity</span>
+        <div class="stepper">
+          <button data-qty="-1">-</button>
+          <span>1</span>
+          <button data-qty="1">+</button>
         </div>
-        <button class="btn g" style="padding: 11px">Confirm booking</button
-        ><button
-          type="button"
-          class="btn o"
-          popovertarget="m10"
-          popovertargetaction="hide"
-        >
-          Close
-        </button>
+      </div>
+
+      <div class="pay"> 
+        <h6>Total</h6>
+        <span class="total">₱3,200</span>
+      </div>
+
+      <div class="confirm">
+        <button type="button" class="btn o" popovertarget="m10" popovertargetaction="hide"> Close </button>
+          <button class="btn g">Confirm booking</button>
+      </div>
+
+      </form>
+    </div>
+
+    <div popover id="m11" class="modal">
+      <div class="img ev10"></div>
+
+      <h3 class="pop-up-title">Persona: Three Ent-t</h3>
+      <p class="sub" style="margin: 0">Persona Live</p>
+      <div class="art"><i class="bi bi-calendar pe-2"></i> March 13, 2027 | 7:00 PM – 11:00 PM</div>
+      <div class="art"><i class="bi bi-geo-alt pe-2"></i> SM MOA Arena, Pasay
+      </div>
+
+      <form class="book" data-id="11">
+        
+        <label>Full name<input name="who" required autocomplete="name" placeholder="Juan Dela Cruz" /></label>
+        <label>Email<input name="email" type="email" required autocomplete="email" placeholder="juandelacruz@gmail.com" /></label>
+        <label>Phone<input name="phone" type="tel" required autocomplete="tel" placeholder="0912-3456-789"/></label>
+        <div class="qty"><span>Quantity</span>
+        <div class="stepper">
+          <button data-qty="-1">-</button>
+          <span>1</span>
+          <button data-qty="1">+</button>
+        </div>
+      </div>
+
+      <div class="pay"> 
+        <h6>Total</h6>
+        <span class="total">₱4,500</span>
+      </div>
+
+      <div class="confirm">
+        <button type="button" class="btn o" popovertarget="m11" popovertargetaction="hide"> Close </button>
+          <button class="btn g">Confirm booking</button>
+      </div>
+
+      </form>
+    </div>
+
+    <div popover id="m12" class="modal">
+      <div class="img ev10"></div>
+
+      <h3 class="pop-up-title">30km Marathon</h3>
+      <p class="sub" style="margin: 0">Persona Live</p>
+      <div class="art"><i class="bi bi-calendar pe-2"></i> March 02, 2027 | 7:00 PM – 11:00 PM</div>
+      <div class="art"><i class="bi bi-geo-alt pe-2"></i> Vermosa C-Town, Cavite
+      </div>
+
+      <form class="book" data-id="12">
+        
+        <label>Full name<input name="who" required autocomplete="name" placeholder="Juan Dela Cruz" /></label>
+        <label>Email<input name="email" type="email" required autocomplete="email" placeholder="juandelacruz@gmail.com" /></label>
+        <label>Phone<input name="phone" type="tel" required autocomplete="tel" placeholder="0912-3456-789"/></label>
+        <div class="qty"><span>Quantity</span>
+        <div class="stepper">
+          <button data-qty="-1">-</button>
+          <span>1</span>
+          <button data-qty="1">+</button>
+        </div>
+      </div>
+
+      <div class="pay"> 
+        <h6>Total</h6>
+        <span class="total">500</span>
+      </div>
+
+      <div class="confirm">
+        <button type="button" class="btn o" popovertarget="m12" popovertargetaction="hide"> Close </button>
+          <button class="btn g">Confirm booking</button>
+      </div>
+
       </form>
     </div>
 
