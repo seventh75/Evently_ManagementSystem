@@ -21,8 +21,10 @@
       <div class="nav">
         <a class="logo" href="#home"><span>EVENTLY.</span></a>
         <nav>
-          <a href="#home">Home</a><a href="#events">Events</a>
-          <a href="#about">About us</a><a href="#attendance">Attendance</a>
+          <a href="#home">Home</a>
+          <a href="#events">Events</a>
+          <a href="#about">About us</a>
+          <a href="#attendance">Attendance</a>
         </nav>
         <a class="me avt-1" href="#attendance" aria-label="My tickets"></a>
       </div>
@@ -284,7 +286,7 @@
             </button>
 
             <button class="card" popovertarget="m6" data-id="6" data-c="Concerts" data-n="Soul Tour: Wings" data-d="February 14, 2027" data-t="6:00 PM – 11:00 PM" data-v="SMDC Ground, Pasay" data-p="3200">
-              <div class="img ev6">
+              <div class="img ev10">
                 <div class="date">FEB<b>14</b></div>
               </div>
               <div class="b">
@@ -319,6 +321,11 @@
           <input class="sr" type="checkbox" id="more" />
           <div class="head">
             <h2>What attendees say</h2>
+            <label class="btn o" for="more">
+              <span class="m">Show more</span>
+              <span class="l">Show less</span>
+               <i class="bi bi-arrow-right"></i>
+            </label>
            
           </div>
 
@@ -326,7 +333,8 @@
             <div class="pic ev2" id="rev-pic">
               <div class="rev-info">
                 <h3>FUN RUN PHILIPPINES</h3>
-                <p><i class="bi bi-geo-alt pe-2"></i>SM MOA ARENA <br><i class="bi bi-calendar"></i> MARCH 01, 2026 | 9 AM</p>
+                <p><i class="bi bi-geo-alt pe-2"></i>SM MOA ARENA <br>
+                  <i class="bi bi-calendar"></i> MARCH 01, 2026 | 9 AM</p>
               </div>
                 <button><i class="bi bi-arrow-right-circle rev-pic-next fs-5"></i></button>
             </div>
@@ -334,15 +342,6 @@
 
             <div class="review-panel">
               <div class="review-top">
-
-                <!-- <label class="btn o" for="more">
-                  <span class="m">Show more</span>
-                  <span class="l">Show less</span>
-                   <i class="bi bi-arrow-right"></i>
-                </label> -->
-
-                <button id="rev-more"> Show more <i class="bi bi-arrow-right"></i>
-                  <button>
                 </div>
                 
               <div class="review-list" id="review-list">
@@ -371,10 +370,6 @@
                     </div>
                   </div>
 
-                  <div class="who">
-                    <div>
-                      <b>Nand Alamillo</b><br /><small>03/07/2026</small></div>
-                  </div>
                 </div>
 
                 <div>
@@ -473,10 +468,10 @@
       <div class="page" id="events">
         <section>
           <h2>Events</h2>
-          <p class="sub">Filter by type or search by name, venue or artist.</p>
+          <p class="sub">Filter by type or search by event, venue or artist.</p>
           <div class="head">
             <div class="chips" style="margin: 0">
-              <label class="chip" for="f-All"><i class="bi bi-check2"></i>All</label>
+              <label class="chip" for="f-All"><i class="bi bi-check-all"></i>All</label>
               <label class="chip" for="f-Sports">Sports</label>
               <label class="chip" for="f-Conferences">Conferences</label>
               <label class="chip" for="f-Concerts">Concerts</label>
@@ -606,7 +601,7 @@
               </div>
             </button>
               
-            <button class="card" popovertarget="m11" data-id="11" data-c="Concerts" data-n="Essence: Spirit" data-d="March 01, 2027" data-t="7:00 PM – 12:00 PM" data-v="Philippine Arena, Bulacan" data-p="3200">
+            <button class="card" popovertarget="m10" data-id="10" data-c="Concerts" data-n="Essence: Spirit" data-d="March 01, 2027" data-t="7:00 PM – 12:00 PM" data-v="Philippine Arena, Bulacan" data-p="3200">
               <div class="img ev11">
                 <div class="date">MAR<b>01</b></div>
               </div>
@@ -661,10 +656,13 @@
         <section>
           <h2>About Evently</h2>
           <p class="sub">Find it. Book it. Show up.</p>
+
           <div class="about">
             <p> Evently brings sports, conferences, concerts and expos into one place. Browse what is coming up, pick your tickets and keep every booking in your Attendance page.
             </p>
-            <p style="margin-top: 12px"> Organisers get a clear way to reach attendees, and attendees get a ticket they can show at the gate. No printing, no lost confirmations.
+            <p> Organisers get a clear way to reach attendees, and attendees get a ticket they can show at the gate. No printing, no lost confirmations.
+            </p>
+            <p style="margin-top: 12px"> Meet the developers behind Evently. We are a team of four students from the Philippines who built this platform as part of our final year project.
             </p>
           </div>
           <div class="team">
@@ -723,7 +721,7 @@
     <footer>
       <div class="fin">
         <div>
-          <div class="logo"><i></i>EVENTLY</div>
+          <div class="logo">EVENTLY.</div>
           <p>+63 995 - 553 - 1836</p>
         </div>
         <div>
@@ -733,10 +731,10 @@
         </div>
         <div>
           <h5>Events</h5>
-          <a href="#events" data-cat="Sports">Sports</a
-          ><a href="#events" data-cat="Conferences">Conferences</a
-          ><a href="#events" data-cat="Concerts">Concerts</a
-          ><a href="#events" data-cat="Expo">Expo</a>
+          <a href="#events" data-cat="Sports">Sports</a>
+          <a href="#events" data-cat="Conferences">Conferences</a>
+          <a href="#events" data-cat="Concerts">Concerts</a>
+          <a href="#events" data-cat="Expo">Expo</a>
         </div>
         <div>
           <h5>Contact</h5>
@@ -926,11 +924,11 @@
       </form>
     </div>
     <div popover id="m6" class="modal">
-      <div class="img ev6"></div>
-      <h3 class="pop-up-title">Soul Tour: Wings</h3>
-      <p class="sub" style="margin: 0">Wings Live</p>
-      <div class="art"><i class="bi bi-calendar pe-2"></i>February 14, 2027 | 6:00 PM – 11:00 PM</div>
-      <div class="art"><i class="bi bi-geo-alt pe-2"></i>SMDC Ground, Pasay
+      <div class="img ev10"></div>
+      <h3 class="pop-up-title">Persona: Three Ent-t</h3>
+      <p class="sub" style="margin: 0">Persona: Three Entertainment</p>
+      <div class="art"><i class="bi bi-calendar pe-2"></i>March 17, 2027 | 7:00 PM – 11:00 PM</div>
+      <div class="art"><i class="bi bi-geo-alt pe-2"></i>SM MOA Arena , Pasay
       </div>
 
       <form class="book" data-id="6">
@@ -948,7 +946,7 @@
 
       <div class="pay"> 
         <h6>Total</h6>
-        <span class="total">₱3,200</span>
+        <span class="total">₱4,500</span>
       </div>
 
       <div class="confirm">
@@ -1142,7 +1140,7 @@
       <div class="img ev10"></div>
 
       <h3 class="pop-up-title">30km Marathon</h3>
-      <p class="sub" style="margin: 0">Persona Live</p>
+      <p class="sub" style="margin: 0">Run to a Good Health</p>
       <div class="art"><i class="bi bi-calendar pe-2"></i> March 02, 2027 | 7:00 PM – 11:00 PM</div>
       <div class="art"><i class="bi bi-geo-alt pe-2"></i> Vermosa C-Town, Cavite
       </div>

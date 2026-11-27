@@ -11,6 +11,7 @@
    --grn: #1f7a2e;
    --hdr: rgba(14, 14, 16, .92);
    box-sizing: border-box;
+
    padding-top: env(safe-area-inset-top, 0px);
    padding-bottom: env(safe-area-inset-bottom, 0px);
    color-scheme: dark
@@ -98,14 +99,6 @@ header {
    gap: 8px
 }
 
-.logo i {
-   width: 22px;
-   height: 26px;
-   border: 3px solid var(--tx);
-   border-radius: 3px;
-   display: inline-block;
-   position: relative
-}
 
 .logo i::after {
    content: "";
@@ -267,11 +260,12 @@ h2 {
    z-index: 2;
    font-size: clamp(20px, 4vw, 40px);
    padding: 2px;
+   transition: 0.3s ease;
 }
 
-.arrow i:hover{
-   color: var(--pur2);
-   transition: 0.2s ease;
+.arrow:hover {
+   background: var(--pur);
+   border-radius: 50%;
 }
 
 
@@ -383,7 +377,7 @@ h2 {
 .card {
    display: block;
    background: transparent;
-   border: 1px solid #fff;
+   border: 1px solid var(--line);
    color: var(--cardtx);
    border-radius: 10px;
    overflow: hidden;
@@ -495,8 +489,6 @@ h2 {
 .reviews {
    position: relative;
    border-radius: 14px;
-   overflow: hidden;
-   background: var(--tx);
 }
 
 .reviews .pic {
@@ -505,6 +497,7 @@ h2 {
    display: flex;
    align-items: center;
    padding: 36px;
+   border-radius: 14px 14px 0 0;
 }
 
 
@@ -531,14 +524,16 @@ h2 {
    position: absolute;
    right: 36px;
    top: 50%;
-   background: transparent;
    font-size: 2rem;
+   background: rgba(0, 0, 0, .5);
+   padding: 4px 12px;
+   border-radius: 50%;
+   color: var(--tx);
 }
 
 .rev-pic-next:hover {
-   width: 48px;
-   border-radius: 50%;
-   background: var(--pur2);
+   background: var(--tx);
+   color: var(--pur2);
    transition: 0.3s ease;
 }
 
@@ -549,7 +544,7 @@ h2 {
    width: 42px;
    height: 42px;
    border-radius: 50%;
-   border: 2px solid #fff;
+   border: 2px solid var(--tx);
    background: rgba(0, 0, 0, .3);
    color: #fff;
    font-size: 18px;
@@ -558,10 +553,10 @@ h2 {
 
 .review-panel {
    padding: 20px 28px 26px;
-   border-radius: 30px 30px 0 0;
+   border-radius: 30px;
    margin-top: -30px;
    position: relative;
-   background: #fff;
+   background: var(--line);
 }
 
 .review-top {
@@ -574,7 +569,7 @@ h2 {
 
    border: 0;
    background: none;
-   color: #555;
+   color: var(--tx);
    font-size: 12px;
 }
 
@@ -591,7 +586,7 @@ h2 {
 .review-list p {
    font-size: 13px;
    margin: 4px 0 12px;
-   color: #333;
+   color: var(--tx);
 }
 
 .stars {
@@ -605,7 +600,6 @@ h2 {
    justify-content: center;
    gap: 10px;
    font-size: 13px;
-   background: #f5f3f8;
 
    
 }
@@ -625,17 +619,17 @@ h2 {
 
  .who .rev-detail {
    
-   color: #555;
+   color: var(--tx);
    
 }
 
 /* ABOUT */
 
 .about {
-   columns: 2;
+   columns: 3;
    gap: 32px;
    color: var(--mut);
-   max-width: 880px;
+   text-align: justify;
 }
 
 .team {
