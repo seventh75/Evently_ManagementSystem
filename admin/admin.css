@@ -844,7 +844,7 @@ body {
     padding: 1rem;
     white-space: nowrap;
     background: var(--pur2);
-    color: var(--text-color--);
+    color: var(--tx);
 }
 
 .lms-table thead tbody tr {
