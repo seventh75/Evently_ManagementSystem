@@ -1164,6 +1164,8 @@ body:has(#f-All:checked) label[for="f-All"] {
    cursor: pointer;
 }
 
+
+
 body:has(#f-Sports:checked) #events .card:not([data-c="Sports"]) {
    display: none;
 }

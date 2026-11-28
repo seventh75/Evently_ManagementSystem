@@ -154,21 +154,21 @@ body {
 }
 
 .line-chart .line-area {
-    fill: var(--green--);
+    fill: var(--line);
     opacity: .12;
 }
 
 .line-chart .line-path {
     fill: none;
-    stroke: var(--green--);
+    stroke: var(--line);
     stroke-width: 3;
     stroke-linejoin: round;
     stroke-linecap: round;
 }
 
 .line-chart .line-dots circle {
-    fill: #fff;
-    stroke: var(--green--);
+    fill: var(--pur);
+    stroke: var(--line);
     stroke-width: 2.5;
     cursor: pointer;
     transition: r .15s;
@@ -176,7 +176,7 @@ body {
 
 .line-chart .line-dots circle:hover {
     r: 7;
-    fill: var(--green--);
+    fill: var(--pur2);
 }
 
 
@@ -215,14 +215,14 @@ body {
     width: 60%;
     max-width: 44px;
     height: var(--h);
-    background: var(--green-dark--);
+    background: var(--line);
     border-radius: 6px 6px 0 0;
     transition: background .15s;
 }
 
 .bar-chart .bar-col:hover .bar-fill {
     border: 1px solid var(--green-dark--);
-    background: var(--green-light--);
+    background: var(--pur);
 }
 
 .bar-chart .bar-value {
@@ -247,6 +247,12 @@ body {
 
 /*----------------- Most Borrowed Book -------------------------*/
 
+.recent-events {
+    background: var(--line);
+    color: var(--tx);
+}
+
+
 .most-borrowed-toolbar {
     position: absolute;
     top: 0;
@@ -257,79 +263,39 @@ body {
     display: flex;
     height: 15vh;
     background-color: var(--gray--);
-    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.4);
-    border-radius: 16px;
-    border-radius: 16px;
-
-    .most-borrowed-toolbar {
-        position: absolute;
-        top: 0;
-        right: 20px;
-    }
-
-    .most-borrowed-body .most-borrowed-book {
-        display: flex;
-        height: 15vh;
-        background-color: var(--gray--);
-        border-radius: 16px;
-        padding: 0.5rem 0;
-        font-family: var(--font-family-poppins);
-        margin: 2rem 0;
-    }
-
-    .most-borrowed-body .most-borrowed-book img {
-        height: 13vh;
-        margin: auto 0.8rem;
-        border-radius: 12px;
-    }
-
-    .most-borrowed-book .most-borrowed-title {
-        margin: 12px 0;
-        line-height: 0.5;
-    }
-
-    .most-borrowed-book .most-borrowed-title p {
-        color: var(--alt-text-color--);
-        opacity: 0.6;
-        font-size: 12px;
-    }
-
-    .most-borrowed-body .most-borrowed-details {
-        position: absolute;
-        bottom: 50%;
-        left: 50%;
-        transform: translate(-40%, -20%);
-        line-height: 0.3;
-        font-size: 12px;
-    }
-
-    .most-borrowed-body .most-borrowed-details2 {
-        position: absolute;
-        bottom: 8%;
-        left: 50%;
-        transform: translate(-40%, -20%);
-        line-height: 0.2;
-        font-size: 12px;
-    }
-
-
-    .most-borrowed-body .most-borrowed-details span,
-    .most-borrowed-body .most-borrowed-details2 span {
-        font-weight: 500;
-        color: var(--alt-text-color--);
-        opacity: 0.5;
-    }
-
-    padding: 0.5rem 0;
-    font-family: var(--font-family-poppins);
+    box-shadow: 4px 4px 8px var(--pur);
+    font-family: inherit;
+    padding: 12px 14px;
     margin: 2rem 0;
+    border-radius: 16px;
 }
 
-.most-borrowed-body .most-borrowed-book img {
-    height: 13vh;
+
+
+.most-borrowed-body .most-borrowed-book .event {
+    height: 12vh;
     margin: auto 0.8rem;
     border-radius: 12px;
 }
+
+.most-borrowed-body .most-borrowed-book .event p {
+    opacity: 0;
+}
+
+.ev1 {
+    background: url(../evently-user/images/concert.jpg) center/cover;
+}
+
+.ev2 {
+    background: url(../evently-user/images/conf2.jpg) center/cover;
+}
+
+.ev3 {
+    background: url(images/tennis.jpg) center/cover;
+}
+
+.ev4 {
+    background: url(images/expo2.jpg) center/cover;}
 
 .most-borrowed-book .most-borrowed-title {
     margin: 12px 0;
@@ -337,7 +303,7 @@ body {
 }
 
 .most-borrowed-book .most-borrowed-title p {
-    color: var(--alt-text-color--);
+    color: inherit;
     opacity: 0.6;
     font-size: 12px;
 }
@@ -364,7 +330,47 @@ body {
 .most-borrowed-body .most-borrowed-details span,
 .most-borrowed-body .most-borrowed-details2 span {
     font-weight: 500;
-    color: var(--alt-text-color--);
+    color: var(--tx);
+    opacity: 0.5;
+}
+
+
+
+.most-borrowed-book .most-borrowed-title {
+    margin: 12px 0;
+    line-height: 0.5;
+    color: var(--tx);
+}
+
+.most-borrowed-book .most-borrowed-title p {
+    color: var(--tx);
+    opacity: 0.6;
+    font-size: 12px;
+}
+
+.most-borrowed-body .most-borrowed-details {
+    position: absolute;
+    bottom: 50%;
+    left: 50%;
+    transform: translate(-40%, -20%);
+    line-height: 0.3;
+    font-size: 12px;
+}
+
+.most-borrowed-body .most-borrowed-details2 {
+    position: absolute;
+    bottom: 8%;
+    left: 50%;
+    transform: translate(-40%, -20%);
+    line-height: 0.2;
+    font-size: 12px;
+}
+
+
+.most-borrowed-body .most-borrowed-details span,
+.most-borrowed-body .most-borrowed-details2 span {
+    font-weight: 500;
+    color: var(--tx);
     opacity: 0.5;
 }
 
@@ -707,7 +713,7 @@ body {
 
 .stat-card:hover {
     color: var(--text-color--);
-    box-shadow: 6px 6px 6px var(--main-color--);
+    box-shadow: 6px 6px 6px var(--pur);
     transform: translateY(-4px);
     transition: all 0.2s ease-in;
 }
@@ -736,6 +742,8 @@ body {
 .panel {
     border-radius: 12px;
     padding: 24px;
+    margin-top: 24px;
+    background-color: var(--pur);
     box-shadow: 0 2px 8px rgba(0, 0, 0, 0.7);
 }
 
@@ -778,9 +786,9 @@ body {
 
 .toolbar .input-group-text {
     padding: 0.5rem 0.8rem;
-    background-color: var(--gray--);
+    background-color: var(--tx);
     border: transparent;
-    color: var(--alt-text-color);
+    color: var(--line);
     padding-left: 1rem;
 }
 
@@ -792,7 +800,7 @@ body {
     border-radius: 0 8px 8px 0;
     font-weight: 400;
     border: transparent;
-    background-color: var(--gray--);
+    background-color: var(--tx);
     font-weight: 450;
 
 
@@ -801,7 +809,7 @@ body {
 .toolbar input:focus {
     outline: none;
     box-shadow: none;
-    background-color: var(--gray--);
+    background-color: var(--tx);
 }
 
 .reports-toolbar {
@@ -835,7 +843,7 @@ body {
     font-weight: 600;
     padding: 1rem;
     white-space: nowrap;
-    background-color: var(--main-color--);
+    background: var(--pur2);
     color: var(--text-color--);
 }
 
@@ -849,22 +857,26 @@ body {
 
 .lms-table tbody tr td {
     font-size: 14px;
-    padding: 1rem 0.8rem;
+    padding: 10px 16px;
+    margin: auto;
 
 
 
 }
 
-.btn-success {
-    background-color: var(--main-color--);
-    color: var(--text-color--);
+
+
+.btn.d-load{
+    position: absolute;
+    right: 4px;
 }
 
 .badge-status {
-    font-size: 11px;
+    font-size: 10px;
     border-radius: 10px;
-    font-weight: 600;
-    padding: 0.2rem 0.5rem;
+    padding: 4px 8px;
+    font-weight: 550;
+    color: var(--tx);
 }
 
 .badge-borrowed {
@@ -1078,17 +1090,19 @@ body {
     width: 100%;
     background-color: #6361611f;
 }
-
+.card-title.ev-attendance {
+    color: var(--line);
+}
 .card-title {
     font-size: clamp(0.5rem, 1vw, 1rem);
     font-weight: 600;
-    color: rgba(58, 61, 63, 0.918);
+    color: var(--tx);
     margin-top: 0.5rem;
 }
 
 .card-text {
     font-size: clamp(0.4rem, 1vw, 0.8rem);
-    color: rgba(58, 61, 63, 0.918);
+    color: var(--tx);
     margin-bottom: 0.5rem;
 }
 
